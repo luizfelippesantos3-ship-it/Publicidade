@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de redação publicitária</title>
+<meta name="claude:search" content="Parte 1 do guia criativo: guia visual de consulta rápida de redação publicitária, a etapa que vem antes da direção de arte. Mostra como gerar ideias (brainstorming, palavra-puxa-palavra, pensamento lateral, mapa mental), a estrutura do anúncio, texto apolíneo e dionisíaco, relação texto e imagem, funções da linguagem, figuras de linguagem com exemplos de anúncios, slogan, gatilhos mentais, web, rádio, TV, IA e um checklist marcável. Visual preto, amarelo e branco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--mut:light-dark(#555,#b5b5b5);--card:light-dark(#f4f4f1,#1e1e1e);--line:light-dark(#dcdcd6,#333);--y:#ffc400;--r:#e30613;--k:#111;--soft:light-dark(#fff6d6,#2a2410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(38px,7vw,64px);font-weight:800}
+h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--k);color:#f2f2f2}
+.dark .mut{color:#bdbdbd}
+.yel{background:var(--y);color:var(--k)}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:var(--card);border-radius:14px;padding:18px;break-inside:avoid}
+.card h3{margin-bottom:.25em}
+.card p{font-size:15px;margin:0 0 .4em}
+.card svg{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:8px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--y);color:var(--k);margin-bottom:8px}
+.tag.r{background:var(--r);color:#fff}
+.ex{background:var(--soft);border-left:0;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:15px}
+.ex b{color:light-dark(#8a5a00,#ffc400)}
+nav{position:sticky;top:0;z-index:5;background:var(--y);color:var(--k)}
+nav .scroll{display:flex;gap:4px;padding:6px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{color:var(--k);text-decoration:none;font-weight:700;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(0,0,0,.12);outline:none}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+/* hero */
+.hero{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}}
+.hero .lead{font-size:18px;color:#dcdcdc}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:18px}
+.split div{border-radius:12px;padding:12px 14px;font-size:15px}
+.split b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:22px}
+.flow{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;background:#1d1d1d;border-radius:14px;padding:12px 14px;color:#f2f2f2;text-decoration:none}
+.step:hover{background:#262626}
+.step .n{width:56px;height:56px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:800 26px "Barlow Condensed",sans-serif}
+.step.hot .n{background:var(--r);color:#fff}
+.step b{font-family:"Barlow Condensed",sans-serif;font-size:24px;display:block;line-height:1.1;color:#fff}
+.step span{font-size:14px;color:#c7c7c7}
+/* lists */
+ol.big{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.big li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+ol.big li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;font:800 20px "Barlow Condensed",sans-serif}
+:root:not([data-theme=light]) ol.big li::before{background:light-dark(#111,#ffc400);color:light-dark(#ffc400,#111)}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:6px 0 6px 26px;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li::before{content:"";position:absolute;left:4px;top:14px;width:10px;height:10px;background:var(--y);border-radius:2px;transform:rotate(45deg)}
+/* tree */
+.tree{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.tree{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}}
+.node{border-radius:14px;padding:16px;position:relative}
+.node h3{font-size:26px}
+.node p{font-size:15px;margin:0}
+.arrow{font:800 22px "Barlow Condensed",sans-serif;opacity:.6}
+.derive{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.derive span{background:var(--k);color:var(--y);font-weight:700;padding:6px 12px;border-radius:99px;font-size:14px}
+/* type */
+.tspec{font-size:34px;line-height:1.1;margin-bottom:6px}
+.bars{display:grid;gap:6px}
+.bar{height:34px;border-radius:8px}
+.wheel{display:flex;gap:6px;margin-bottom:8px}
+.wheel i{flex:1;height:44px;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+.tbl{overflow-x:auto;background:var(--card);border-radius:14px}
+/* checklist */
+.ck{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ck fieldset{border:0;margin:0;padding:16px;background:var(--card);border-radius:14px;break-inside:avoid}
+.ck legend{font:800 24px "Barlow Condensed",sans-serif;padding:0;float:left;width:100%;margin-bottom:6px}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15px;clear:both}
+.ck input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--ink);border-radius:6px;margin:0;display:grid;place-items:center;cursor:pointer}
+.ck input:checked{background:var(--y);border-color:var(--y)}
+.ck input:checked::after{content:"";width:7px;height:12px;border:solid var(--k);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ck input:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.ck label:has(input:checked) span{color:var(--mut);text-decoration:line-through}
+.meter{height:14px;background:var(--card);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.meter i{display:block;height:100%;background:var(--y);width:0;transition:width .3s}
+button{font:700 16px Barlow,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+a{color:inherit}
+.prompt{display:grid;gap:8px}
+.prompt div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;background:var(--card);border-radius:10px;padding:10px 12px;font-size:15px}
+.prompt b{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+@media(max-width:520px){.prompt div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.meter i{transition:none}}
+@media print{
+ :root{color-scheme:light}
+ nav,button{display:none}
+ body{font-size:12pt}
+ .band{padding:14pt 0}
+ .dark{background:#fff;color:#111}.dark .mut,.hero .lead{color:#444}
+ .step{background:#f1f1f1;color:#111}.step span{color:#444}
+ .card,.ck fieldset,.node{border:1px solid #ccc}
+ h2{break-after:avoid}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* site */
+.site{background:#000;color:#f2f2f2}
+.site .scroll{display:flex;gap:4px;align-items:center;padding:4px max(5vw,16px);max-width:1240px;margin:0 auto}
+.site a{color:#f2f2f2;text-decoration:none;font-weight:600;font-size:14px;padding:10px 10px;border-radius:8px;white-space:nowrap}
+.site a.brand{font:800 18px "Barlow Condensed",sans-serif;color:var(--y);margin-right:auto;padding-left:0}
+.site a[aria-current=page]{background:var(--y);color:var(--k)}
+.site a:hover,.site a:focus-visible{outline:2px solid var(--y);outline-offset:-2px}
+.next{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.next a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--y);color:var(--k);font-weight:700;text-decoration:none}
+.next a.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+/* estilos artísticos */
+.sw{display:flex;gap:4px;margin:6px 0 10px}
+.sw i{flex:1;height:18px;border-radius:4px}
+.st dl{margin:0;font-size:15px}
+.st dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin-top:8px}
+.st dd{margin:2px 0 0}
+.st .era{font-size:13px;color:var(--mut);margin:0 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:var(--card);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
+.yel .chips span,.dark .chips span{background:rgba(0,0,0,.12)}
+.dark .chips span{background:#262626;color:#eee}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.filters button{min-height:40px;font-size:15px;border-radius:99px;padding:0 14px}
+.filters button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--k)}
+.card[hidden]{display:none}
+/* roteiro */
+.script{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.script>div{padding:10px 12px;border-bottom:1px solid var(--line)}
+.script>div:nth-child(odd){background:var(--card);font-weight:700}
+.script>div:nth-last-child(-n+2){border-bottom:0}
+.dual{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.q{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:800;line-height:1.1;margin:4px 0 6px}
+/* hub */
+.hub{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hub a{display:block;text-decoration:none;border-radius:16px;padding:22px;color:inherit}
+.hub a .n{font:800 64px/1 "Barlow Condensed",sans-serif}
+.hub a h2{margin:.2em 0}
+.hub a:hover,.hub a:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+@media print{.site,.filters,.next{display:none}}
+</style>
+</head>
+<body>
+<div class="site"><div class="scroll"><a class="brand" href="index.html">Guia criativo</a><a href="redacao.html" aria-current="page">1 Redação</a><a href="direcao-de-arte.html">2 Direção de arte</a><a href="fotografia.html">3 Fotografia</a></div></div>
+
+<header class="band dark">
+ <div class="in hero">
+  <div>
+   <span class="tag">Etapa 1 · antes da direção de arte</span>
+   <h1>Redação publicitária: a ideia nasce na palavra</h1>
+   <p class="lead">O redator cria o conceito junto com o diretor de arte. Antes de abrir qualquer programa, resolva o que a peça vai <b>dizer</b>. Siga as 5 etapas ao lado e confira tudo no checklist do fim.</p>
+   <div class="split">
+    <div class="yel"><b>Redator</b>Conceito, títulos, textos, slogans, spots, roteiros e legendas. Faz a revisão final e a defesa.</div>
+    <div style="background:#2a2a2a;color:#eee"><b>Diretor de arte</b>Transforma o conceito em imagem. Os dois formam a dupla de criação.</div>
+   </div>
+  </div>
+  <div class="flow" aria-label="Processo da redação em 5 etapas">
+   <a class="step" href="#antes"><span class="n">1</span><span><b>Briefing e pesquisa</b><span>Mercado, concorrentes, histórico da marca, público e a linguagem dele.</span></span></a>
+   <a class="step" href="#ideias"><span class="n">2</span><span><b>Gerar ideias</b><span>Brainstorming, palavra-puxa-palavra, pensamento lateral, mapa mental.</span></span></a>
+   <a class="step hot" href="#estrutura"><span class="n">3</span><span><b>Conceito e título</b><span>A ideia central e a frase que abre a peça.</span></span></a>
+   <a class="step" href="#linguagem"><span class="n">4</span><span><b>Texto e formatos</b><span>Linguagem, figuras, slogan, CTA; web, rádio e TV.</span></span></a>
+   <a class="step" href="#checklist"><span class="n">5</span><span><b>Revisão e defesa</b><span>Revisar, amarrar tudo ao conceito e defender a ideia.</span></span></a>
+  </div>
+ </div>
+</header>
+
+<nav aria-label="Seções"><div class="scroll">
+ <a href="#antes">Antes de escrever</a><a href="#ideias">Gerar ideias</a><a href="#estrutura">Estrutura do anúncio</a><a href="#texto-imagem">Texto e imagem</a><a href="#linguagem">Linguagem</a><a href="#figuras">Figuras</a><a href="#slogan">Slogan</a><a href="#gatilhos">Gatilhos</a><a href="#formatos">Web, rádio e TV</a><a href="#marca">Marca e defesa</a><a href="#ia">IA</a><a href="#checklist">Checklist</a>
+</div></nav>
+
+<!-- ANTES -->
+<section class="band" id="antes">
+ <div class="in">
+  <h2>1. Antes de escrever</h2>
+  <div class="grid">
+   <div class="card"><h3>Leia o briefing</h3><p>Ele vem do atendimento. Sublinhe objetivo, público, verba, prazo e o que é obrigatório. Volte a ele no fim para conferir.</p></div>
+   <div class="card"><h3>Pesquise</h3><ul class="tick"><li>Mercado e concorrentes (benchmarking)</li><li>Campanhas anteriores e histórico da marca</li><li>Público: hábitos, idade, gostos, <b>linguagem</b></li><li>A visão de marketing do cliente</li></ul></div>
+   <div class="card"><h3>Adequação</h3><p>"Todo texto existe para atender a uma finalidade, num contexto determinado, numa situação reconhecível" (Santaella). Pergunte sempre: para quem, onde e para quê?</p></div>
+  </div>
+  <div class="ex"><b>Na Dimel:</b> são dois públicos com linguagens diferentes. O <b>eletricista</b> quer preço, rendimento e confiança técnica; o <b>cliente de casa ou reforma</b> quer facilidade e um ambiente bonito. O tom da marca é direto e promocional.</div>
+ </div>
+</section>
+
+<!-- IDEIAS -->
+<section class="band yel" id="ideias">
+ <div class="in">
+  <h2>2. Gerar ideias</h2>
+  <p>Primeiro quantidade, depois qualidade. Escolha uma técnica, marque um tempo fixo e só no fim selecione as melhores em linhas criativas.</p>
+  <div class="grid" style="margin-top:16px">
+   <div class="card" style="background:#fff;color:#111">
+    <span class="tag r">Alex Osborn, 1953</span>
+    <h3>Brainstorming: 4 regras</h3>
+    <ol class="big" style="margin-top:8px">
+     <li><span><b>Quantidade gera qualidade.</b></span></li>
+     <li><span><b>Nada de críticas.</b> Adie o julgamento.</span></li>
+     <li><span><b>Ideias loucas são bem-vindas.</b></span></li>
+     <li><span><b>Combine e melhore</b> as ideias dos outros.</span></li>
+    </ol>
+    <p class="small" style="margin-top:10px">6 a 12 pessoas, cerca de 30 minutos, um mediador, o problema escrito à vista e alguém anotando tudo.</p>
+   </div>
+   <div class="card" style="background:#111;color:#f2f2f2">
+    <span class="tag">Carrascoza</span>
+    <h3>Palavra-puxa-palavra</h3>
+    <p style="color:#ddd">Escreva a palavra-chave do produto e puxe associações por semelhança (o eixo do paradigma, de Saussure), por som, radical ou sentido.</p>
+    <svg viewBox="0 0 300 150" role="img" aria-label="Exemplo de palavra-puxa-palavra a partir de luz">
+     <g stroke="#ffc400" stroke-width="2">
+      <line x1="150" y1="75" x2="50" y2="25"/><line x1="150" y1="75" x2="250" y2="25"/><line x1="150" y1="75" x2="40" y2="125"/><line x1="150" y1="75" x2="260" y2="125"/><line x1="150" y1="75" x2="150" y2="135"/><line x1="150" y1="75" x2="150" y2="15"/>
+     </g>
+     <rect x="115" y="58" width="70" height="34" rx="17" fill="#ffc400"/><text x="150" y="81" text-anchor="middle" font-size="18" font-weight="800" fill="#111" font-family="Barlow Condensed">LUZ</text>
+     <g font-size="14" fill="#fff" text-anchor="middle" font-family="Barlow"><text x="50" y="20">brilho</text><text x="250" y="20">ideia</text><text x="40" y="142">acender</text><text x="260" y="142">clareza</text><text x="150" y="148">ambiente</text><text x="150" y="11">energia</text></g>
+    </svg>
+    <p class="small" style="color:#bbb">Exemplo de treino a partir da campanha "Iluminação e Design".</p>
+   </div>
+   <div class="card" style="background:#fff;color:#111">
+    <span class="tag r">Edward de Bono, 1967</span>
+    <h3>Pensamento lateral</h3>
+    <p>Mexa no produto ou na situação de 6 jeitos:</p>
+    <div class="chips"><span>Combinar</span><span>Substituir</span><span>Inverter</span><span>Eliminar</span><span>Exagerar</span><span>Reordenar</span></div>
+    <p class="small">Ex.: <b>exagerar</b> "um ventilador tão forte que..."; <b>inverter</b> "o calor pede desconto".</p>
+   </div>
+   <div class="card" style="background:#fff;color:#111">
+    <h3>Associação de ideias</h3>
+    <p>Ligue o produto a outra coisa por:</p>
+    <div class="chips"><span>Semelhança</span><span>Contraste</span><span>Contiguidade</span><span>Causa e efeito</span><span>Sucessão</span></div>
+   </div>
+   <div class="card" style="background:#fff;color:#111">
+    <span class="tag r">Tony Buzan</span>
+    <h3>Mapa mental</h3>
+    <p>Palavra e imagem no centro, 3 ou mais cores, uma palavra por linha, ramos grossos perto do centro e finos nas pontas.</p>
+    <p class="small">MindMeister · XMind · Coggle · FreeMind</p>
+   </div>
+   <div class="card" style="background:#fff;color:#111">
+    <h3>Post-it e Design Thinking</h3>
+    <p><b>Post-it:</b> rodadas rápidas, cada ideia num papel; mova as melhores para outra coluna.</p>
+    <p><b>Double Diamond:</b> Descobrir → Definir → Desenvolver → Entregar. Equilibre desejo das pessoas, viabilidade técnica e de negócio.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ESTRUTURA -->
+<section class="band" id="estrutura">
+ <div class="in">
+  <h2>3. Estrutura do anúncio</h2>
+  <div class="dual">
+   <div>
+    <svg viewBox="0 0 300 375" role="img" aria-label="Anatomia de um anúncio: título, subtítulo, imagem, texto, chamada para ação, slogan e assinatura" style="width:100%;max-width:420px;display:block;border-radius:14px;background:#111">
+     <rect x="20" y="20" width="260" height="44" rx="6" fill="#ffc400"/><text x="150" y="50" text-anchor="middle" font-size="24" font-weight="800" fill="#111" font-family="Barlow Condensed">CALOR? A DIMEL RESOLVE.</text>
+     <text x="150" y="84" text-anchor="middle" font-size="14" fill="#ddd" font-family="Barlow">Ventilador com preço de verão</text>
+     <rect x="60" y="96" width="180" height="140" rx="10" fill="#2a2a2a"/><circle cx="150" cy="160" r="44" fill="none" stroke="#ffc400" stroke-width="6"/><circle cx="150" cy="160" r="8" fill="#ffc400"/><rect x="146" y="204" width="8" height="26" fill="#ffc400"/>
+     <circle cx="236" cy="110" r="30" fill="#e30613"/><text x="236" y="116" text-anchor="middle" font-size="16" font-weight="800" fill="#fff" font-family="Barlow Condensed">-24%</text>
+     <rect x="20" y="250" width="180" height="8" rx="3" fill="#777"/><rect x="20" y="264" width="150" height="8" rx="3" fill="#777"/>
+     <text x="20" y="298" font-size="22" font-weight="800" fill="#ffc400" font-family="Barlow Condensed">R$ 189,90</text>
+     <rect x="176" y="280" width="104" height="30" rx="15" fill="#e30613"/><text x="228" y="300" text-anchor="middle" font-size="14" font-weight="700" fill="#fff" font-family="Barlow">Compre já</text>
+     <line x1="20" y1="326" x2="280" y2="326" stroke="#444"/>
+     <text x="20" y="352" font-size="13" fill="#bbb" font-family="Barlow">slogan da campanha</text><rect x="210" y="336" width="70" height="24" rx="4" fill="#ffc400"/><text x="245" y="353" text-anchor="middle" font-size="14" font-weight="800" fill="#111" font-family="Barlow Condensed">DIMEL</text>
+    </svg>
+    <p class="small mut" style="margin-top:6px">Rough de treino do post P1. Os textos são exemplos.</p>
+   </div>
+   <div>
+    <ol class="big">
+     <li><span><b>Título</b>: a proposição. Criativo, chama a atenção. Pode partir de clichê, ditado ou frase feita alterada a favor da marca.</span></li>
+     <li><span><b>Subtítulo</b>: informativo, explica o título.</span></li>
+     <li><span><b>Imagem</b>: conversa com o título (veja texto e imagem).</span></li>
+     <li><span><b>Texto</b>: a argumentação, dentro do mesmo campo semântico.</span></li>
+     <li><span><b>CTA</b>: o convite à ação, no imperativo.</span></li>
+     <li><span><b>Slogan e assinatura</b>: fecham com a marca.</span></li>
+    </ol>
+   </div>
+  </div>
+
+  <h3 style="margin-top:28px">Apolíneo ou dionisíaco? (Carrascoza)</h3>
+  <div class="dual">
+   <div class="card">
+    <span class="tag">Apolíneo · razão</span>
+    <p class="q">Proposição → Argumentação → Convite à ação</p>
+    <p>Texto dissertativo, valorização prática e crítica (custo e benefício). Vem do discurso deliberativo de Aristóteles.</p>
+    <p class="small"><b>Recursos:</b> unidade (uma ideia só), circularidade (o fim retoma o título), números, "o único", superação, comparação, valorização do inferior, presente do indicativo e imperativo.</p>
+   </div>
+   <div class="card">
+    <span class="tag r">Dionisíaco · emoção</span>
+    <p class="q">Enredo → Personagens → Encantamento</p>
+    <p>Texto narrativo, valorização utópica e lúdica. Conta uma história com personagens, ambiente e tempo: apresentação, complicação, clímax e desfecho.</p>
+    <p class="small">Bom para Reels, TV e campanhas afetivas.</p>
+   </div>
+  </div>
+  <div class="ex"><b>Na Dimel (apolíneo):</b> Proposição "CALOR? A DIMEL RESOLVE." · Argumentação "De R$ 249,90 por R$ 189,90 ou 10x de R$ 18,99" · Convite "Garanta o seu na loja ou no site". O fim pode retomar o título: "Calor resolvido."</div>
+  <div class="card" style="margin-top:16px">
+   <h3>Regras rápidas do texto</h3>
+   <div class="grid g3">
+    <ul class="tick"><li>Título criativo + subtítulo informativo</li><li>Uma ideia só (unidade)</li><li>Estrutura circular</li><li>Claro, correto, objetivo</li></ul>
+    <ul class="tick"><li>Frases curtas e afirmativas</li><li>Voz ativa, tempo presente</li><li>Poucos adjetivos, advérbios e superlativos</li><li>Substantivos concretos</li></ul>
+    <ul class="tick"><li>Palavras do repertório do público</li><li>Inclua o consumidor ("você")</li><li>Termine com imperativo (CTA)</li><li>Confira o briefing de novo</li></ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- TEXTO E IMAGEM -->
+<section class="band dark" id="texto-imagem">
+ <div class="in">
+  <h2>Texto e imagem: 4 relações</h2>
+  <p class="mut">Decida, junto com o diretor de arte, qual relação o título e a imagem vão ter.</p>
+  <div class="grid" id="ti" style="margin-top:14px"></div>
+  <p class="small mut" style="margin-top:10px">Base: Santaella, Barthes (mensagem verbal, denotativa e figurada) e Eco (o nível tropológico, das figuras, é o mais usado na publicidade).</p>
+ </div>
+</section>
+
+<!-- LINGUAGEM -->
+<section class="band" id="linguagem">
+ <div class="in">
+  <h2>4. Linguagem</h2>
+  <h3>Funções da linguagem (Jakobson)</h3>
+  <p>As duas "armas da publicidade" são a <b>conativa</b> (a venda) e a <b>poética</b> (a arte).</p>
+  <div class="grid g3" id="funcoes"></div>
+  <div class="dual" style="margin-top:22px">
+   <div class="card"><h3>Coesão = estrutura</h3><p>Liga as frases: conectivos, retomadas, substituições, elipses. Cada frase é um elo de uma corrente que leva o leitor até a marca.</p></div>
+   <div class="card"><h3>Coerência = sentido</h3><p>O todo faz sentido: não se contradiz, não repete à toa (tautologia) e é relevante para o público.</p></div>
+  </div>
+  <div class="dual" style="margin-top:16px">
+   <div class="card"><h3>Tipos de texto</h3><p><b>Descritivo:</b> retrato por escrito, adjetivos. <b>Narrativo:</b> história com personagens. <b>Dissertativo:</b> dados ou tese. <b>Injuntivo:</b> instruções.</p></div>
+   <div class="card"><h3>Ambiguidade</h3><p>Duplo sentido (polissemia, homonímia, trocadilho, leitura verbal e visual) chama atenção e gera curiosidade. O risco é o ruído: teste se o público entende.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- FIGURAS -->
+<section class="band" id="figuras" style="background:var(--card)">
+ <div class="in">
+  <h2>Figuras de linguagem que vendem</h2>
+  <div class="grid g3" id="figs"></div>
+  <p class="small mut" style="margin-top:12px">Outras: metonímia, catacrese, sinestesia, anáfora, elipse, pleonasmo, eufemismo, onomatopeia, aliteração, assonância, paronomásia.</p>
+ </div>
+</section>
+
+<!-- SLOGAN -->
+<section class="band yel" id="slogan">
+ <div class="in">
+  <h2>Slogan</h2>
+  <p>Vem do escocês <i>sluagh-ghairm</i>, "grito de guerra". Tem que ser fácil de memorizar e memorável: um pé no familiar, outro na surpresa.</p>
+  <div class="grid g3" style="margin:14px 0">
+   <div class="card" style="background:#111;color:#f2f2f2"><h3>Prender a atenção</h3><p style="color:#ccc">Concisão, ritmo, sonoridade.</p></div>
+   <div class="card" style="background:#111;color:#f2f2f2"><h3>Fazer aderir</h3><p style="color:#ccc">O público concorda e repete.</p></div>
+   <div class="card" style="background:#111;color:#f2f2f2"><h3>Resumir</h3><p style="color:#ccc">Sintetiza a marca e todos os seus discursos (Reboul).</p></div>
+  </div>
+  <div class="grid" id="taticas"></div>
+  <div class="card" style="background:#fff;color:#111;margin-top:16px"><h3>Slogan ou tagline?</h3><p><b>Slogan</b> é da campanha ou do produto e pode mudar. <b>Tagline</b> é da marca e é permanente. No outdoor, frase ultracurta; no rádio e na TV, fecha a peça; no impresso, vira título ou assinatura.</p></div>
+ </div>
+</section>
+
+<!-- GATILHOS -->
+<section class="band" id="gatilhos">
+ <div class="in">
+  <h2>Gatilhos mentais</h2>
+  <p>Persuadir não é manipular. Use o gatilho que é <b>verdade</b> para a oferta, sem banalizar.</p>
+  <div class="grid g3" id="gat"></div>
+  <p class="small mut" style="margin-top:10px">Também: prazer x dor, amor e conexão, confiança, humanização, coerência.</p>
+ </div>
+</section>
+
+<!-- FORMATOS -->
+<section class="band dark" id="formatos">
+ <div class="in">
+  <h2>Web, redes, rádio e TV</h2>
+  <div class="grid" style="margin-top:12px">
+   <div class="card" style="background:#1d1d1d">
+    <span class="tag">Web e redes</span>
+    <h3>Webwriting</h3>
+    <ul class="tick" style="color:#eee"><li>Atenção é a mercadoria: frases curtas, linguagem simples</li><li>Fale com a persona; use perguntas e links</li><li>SEO: palavra-chave, title, meta description até 160 caracteres, H1 e H2, URL amigável</li><li>Instagram: legenda curta, link na bio, 1 ou 2 hashtags, emojis com adequação</li><li>Agenda editorial e tom de voz da marca</li></ul>
+    <p class="small mut" style="margin-top:8px">Copywriting de resposta direta usa CTA forte ("clique e saiba mais"); a redação publicitária clássica é mais <i>soft sell</i>.</p>
+   </div>
+   <div class="card" style="background:#1d1d1d">
+    <span class="tag">Rádio</span>
+    <h3>Escreva para o ouvido</h3>
+    <ul class="tick" style="color:#eee"><li>Ordem direta, coloquial, frases curtas; leia em voz alta</li><li>Cerca de 50 palavras a cada 30"</li><li>1ª frase situa lugar e tempo; nome do anunciante no início e repetido</li><li>Um só benefício; nunca diga "veja"</li><li>Reserve 1" no início e no fim e 3" para a assinatura</li></ul>
+    <div class="chips"><span>Spot</span><span>Jingle</span><span>Foguete 5"</span><span>Flash 15"</span><span>Padrão 30"</span><span>Testemunhal</span></div>
+   </div>
+   <div class="card" style="background:#1d1d1d">
+    <span class="tag">TV, vídeo e Reels</span>
+    <h3>Começo, meio e fim</h3>
+    <ul class="tick" style="color:#eee"><li>Problema → complicação → clímax → resolução (o produto)</li><li>Packshot de 3 a 4" no final</li><li>Ideal 28" num filme de 30"</li><li>Lettering curto que não repete a imagem</li><li>Assinatura com slogan ou tagline</li></ul>
+    <p class="small mut" style="margin-top:8px">Teste final: "você deixaria de ir ao banheiro para ver?"</p>
+   </div>
+  </div>
+  <h3 style="margin-top:26px">Roteiro de rádio em 2 colunas</h3>
+  <div class="script" aria-label="Exemplo de roteiro de spot de rádio">
+   <div>BG</div><div>Trilha animada de obra, sobe e desce (fade in).</div>
+   <div>Efeito</div><div>Som de furadeira.</div>
+   <div>Loc. 1</div><div>Segunda de manhã, obra começando. Faltou ferramenta? Na Dimel tem o Kit do Eletricista completo.</div>
+   <div>Loc. 1</div><div>Alicate, chave de teste, fita isolante e muito mais, num preço que cabe na obra.</div>
+   <div>Loc. 2</div><div>Dimel. (assinatura com slogan)</div>
+   <div>BG</div><div>Fade out.</div>
+  </div>
+  <p class="small mut" style="margin-top:8px">Exemplo de treino baseado no cartaz I3 "Kit do Eletricista". Loc. = locutor; BG = trilha de fundo.</p>
+ </div>
+</section>
+
+<!-- MARCA -->
+<section class="band" id="marca">
+ <div class="in">
+  <h2>Marca, naming e defesa</h2>
+  <div class="grid">
+   <div class="card"><h3>Tom de voz</h3><p>Siga o brandbook ou guia de linguagem da marca. A mesma oferta soa diferente numa marca séria e numa marca irreverente.</p></div>
+   <div class="card"><h3>Naming</h3><p>Curto, marcante, boa sonoridade. Estratégias: descrição, sigla, combinação, evocativo, inventado, lugar. Confira no INPI e no Registro.br.</p></div>
+   <div class="card"><h3>Defesa do conceito</h3><p>Geralmente quem escreve é o redator. Mostre a pesquisa e o raciocínio, ligue aos valores da marca e ao briefing, cite fundamentos (linguística, Gestalt, semiótica) e defenda também as peças e mídias.</p></div>
+   <div class="card"><h3>Apresentação</h3><p>Cerca de 10 minutos, até 10 slides, pouco texto, todas as peças amarradas ao conceito. Treine em voz alta, prepare-se para objeções e feche com o conceito numa frase de efeito.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- IA -->
+<section class="band" id="ia" style="background:var(--card)">
+ <div class="in">
+  <h2>IA na redação</h2>
+  <div class="derive" style="margin-top:4px"><span>Briefing</span><span>Campo semântico</span><span>Títulos</span><span>Slogans</span><span>Textos</span><span>Variações e teste A/B</span></div>
+  <div class="grid g3" style="margin-top:16px">
+   <div class="card"><h3>Escreva primeiro</h3><p>Faça sua versão sem IA, depois peça variações. Assim a ideia é sua.</p></div>
+   <div class="card"><h3>Prompt detalhado</h3><p>Dê o briefing, o público, o tom da marca e o formato.</p></div>
+   <div class="card"><h3>Curadoria humana</h3><p>Revise, corte, adapte à voz da marca e cheque os fatos. A IA não assina a peça: você assina.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="band" id="checklist">
+ <div class="in">
+  <div class="row"><h2 style="margin:0">5. Checklist do texto</h2><button id="reset" type="button">Limpar marcações</button></div>
+  <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+  <p class="small mut" id="count">0 itens marcados</p>
+  <form class="ck" id="ck"></form>
+ </div>
+</section>
+
+<footer class="band dark">
+ <div class="in">
+  <p class="mut">Feito a partir das aulas 01 a 12 de Redação Publicitária e Processos Criativos (pasta "Redação publicitária" do seu Drive). Os exemplos da Dimel são só para treino.</p>
+  <div class="next"><a href="direcao-de-arte.html">Próximo: Direção de arte →</a><a class="ghost" href="index.html">Início</a></div>
+ </div>
+</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const Y='var(--y)',R='var(--r)',C='currentColor';
+const card=(svg,t,p)=>`<div class="card" style="background:#1d1d1d"><svg viewBox="0 0 200 100" role="img" aria-label="${t}">${svg}</svg><h3>${t}</h3><p style="color:#ccc">${p}</p></div>`;
+const word=(x,y,t,f='#ffc400')=>`<text x="${x}" y="${y}" font-size="20" font-weight="800" fill="${f}" font-family="Barlow Condensed" text-anchor="middle">${t}</text>`;
+$('ti').innerHTML=[
+ [`<rect width="200" height="100" fill="#111"/><circle cx="60" cy="50" r="28" fill="none" stroke="#ffc400" stroke-width="5"/>${word(140,56,'VENTILADOR')}`,'Redundância','Texto e imagem dizem a mesma coisa. Claro, mas pouco criativo.'],
+ [`<rect width="200" height="100" fill="#111"/><circle cx="60" cy="50" r="28" fill="none" stroke="#ffc400" stroke-width="5"/>${word(140,56,'10x R$18,99')}`,'Complementaridade','Um precisa do outro: a imagem mostra, o texto acrescenta.'],
+ [`<rect width="200" height="100" fill="#111"/><circle cx="60" cy="50" r="22" fill="#e30613"/><path d="M48 50h24M60 38v24" stroke="#fff" stroke-width="4"/>${word(140,56,'Relaxe.')}`,'Discrepância','Não batem de propósito: gera estranhamento, ironia, atenção.'],
+ [`<rect width="200" height="100" fill="#111"/><circle cx="60" cy="40" r="20" fill="#ffc400"/><rect x="54" y="60" width="12" height="10" fill="#888"/>${word(140,56,'Tive uma ideia.')}`,'Ressignificação','Juntos criam um sentido novo que nenhum teria sozinho.']
+].map(a=>card(...a)).join('');
+
+$('funcoes').innerHTML=[
+ ['Emotiva','Foco em quem fala: sentimentos, 1ª pessoa.',''],
+ ['Poética','Foco na mensagem: ritmo, rima, jogo de palavras.','arma'],
+ ['Conativa','Foco no público: imperativo. "Compre", "ligue já".','arma'],
+ ['Referencial','Foco no assunto: informação, dados, preço.',''],
+ ['Metalinguística','A linguagem falando dela mesma.',''],
+ ['Fática','Foco no canal: "alô?", "tá me ouvindo?".','']
+].map(([t,p,a])=>`<div class="card"${a?' style="outline:3px solid var(--y)"':''}>${a?'<span class="tag">Arma da publicidade</span>':''}<h3>${t}</h3><p>${p}</p></div>`).join('');
+
+$('figs').innerHTML=[
+ ['Metáfora','"Perfeito para os primeiros quilômetros de vida."','Smart Baby Comfort'],
+ ['Antítese','"O dia acaba. Sua beleza continua."',''],
+ ['Paradoxo','"Grandes pequeninos."','Hering Kids'],
+ ['Hipérbole','"Você nunca provou nada igual."','Vigor'],
+ ['Prosopopeia','"Limão desabafa: Já passei muito aperto na minha vida."','Hortifruti'],
+ ['Gradação','"Sua pele limpa, leve e fresca."','Needs'],
+ ['Ironia','"Nossos clientes nunca voltaram para reclamar."','Sinaf'],
+ ['Hipérbole','"Mais afiado do que você pensa."','WMF']
+].map(([t,q,m])=>`<div class="card"><span class="tag">${t}</span><p class="q" style="font-size:22px">${q}</p><p class="small mut">${m}</p></div>`).join('');
+
+$('taticas').innerHTML=[
+ ['Provérbio','"Nada é bom por acaso." (Leite Moça)'],
+ ['Sentido inesperado','"Mão, só tem duas." (Brastemp)'],
+ ['Palavra de ordem','"Abuse e use." (C&A)'],
+ ['Ritmo e entrecorte','"Depois do esporte. Depois do banho. Depois de tudo." (After Sport)'],
+ ['Ironia','"Liderança absoluta em segundo lugar." (SBT)'],
+ ['Prosopopeia','"Um amigo na praça." (Banorte)'],
+ ['Paradoxo','"O jornal que mais se compra. E o que nunca se vende." (Folha)'],
+ ['Elipse','"Quem conhece, confia." (Volkswagen)']
+].map(([t,q],i)=>`<div class="card" style="background:#fff;color:#111"><span class="tag r">${i+1}. ${t}</span><p style="font-size:16px;margin:0">${q}</p></div>`).join('');
+
+$('gat').innerHTML=[
+ ['Escassez','"Últimas unidades."'],['Urgência','"Só até domingo."'],['Antecipação','"Amanhã começa o Feirão."'],['Prova social','"O kit mais vendido entre eletricistas."'],['Novidade','"Chegou a nova linha de LED."'],['Reciprocidade','"Ganhe um guia grátis de instalação."'],['Exclusividade','"Só para clientes do cartão."'],['Curiosidade','"Sabe quanto a sua lâmpada gasta?"'],['Autoridade','"Recomendado por quem instala."'],['Aversão à perda','"Não perca 24% de desconto."']
+].map(([t,q])=>`<div class="card"><h3>${t}</h3><p class="mut">${q}</p></div>`).join('');
+
+const ck=[
+ ['Estratégia',['Li o briefing e sei o objetivo em uma frase','Pesquisei concorrentes e o histórico da marca','Sei quem é o público e como ele fala','O tom segue a voz da marca']],
+ ['Ideia',['Gerei muitas ideias antes de escolher','Usei pelo menos uma técnica (brainstorming, palavra-puxa-palavra, lateral, mapa mental)','O conceito cabe numa frase','Combinei com o diretor de arte a relação texto e imagem']],
+ ['Texto',['O título chama atenção e o subtítulo explica','Proposição, argumentação e convite à ação estão claros','Uma ideia só; o final retoma o título','Frases curtas, voz ativa, presente','Termina com CTA no imperativo','Coeso e coerente, sem ambiguidade que vire ruído']],
+ ['Formato',['O texto cabe no formato (legenda, spot de 30", filme de 30")','Rádio: li em voz alta e cronometrei','Vídeo: tem packshot e assinatura','Web: palavra-chave, meta description e hashtags conferidas']],
+ ['Entrega',['Revisei ortografia, preços e datas','Se usei IA, fiz a curadoria e adaptei à marca','Sei defender o conceito e as peças']]
+];
+let saved={};try{saved=JSON.parse(localStorage.getItem('guia-red-ck')||'{}')}catch(e){}
+$('ck').innerHTML=ck.map(([g,items],gi)=>`<fieldset><legend>${g}</legend>${items.map((t,i)=>{const id=`r${gi}-${i}`;return`<label for="${id}"><input type="checkbox" id="${id}" ${saved[id]?'checked':''}><span>${t}</span></label>`}).join('')}</fieldset>`).join('');
+const total=ck.reduce((n,[,i])=>n+i.length,0);
+const upd=()=>{const s={};let n=0;document.querySelectorAll('#ck input').forEach(b=>{if(b.checked){s[b.id]=1;n++}});try{localStorage.setItem('guia-red-ck',JSON.stringify(s))}catch(e){}$('bar').style.width=(n/total*100)+'%';$('count').textContent=`${n} de ${total} itens marcados`};
+$('ck').addEventListener('change',upd);
+$('reset').addEventListener('click',()=>{document.querySelectorAll('#ck input').forEach(b=>b.checked=false);upd()});
+upd();
+}
+</script>
+</body>
+</html>
