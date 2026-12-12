@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia de direção de arte</title>
+<meta name="claude:search" content="Parte 2 do guia criativo. Guia visual de consulta rápida sobre direção de arte e design gráfico, do briefing à entrega. Inclui 21 estilos artísticos da história da arte com paleta e uso em publicidade. Mostra o processo criativo em etapas, exemplos desenhados de princípios de design, Gestalt, layout, tipografia e cor, dicas de execução em Photoshop, Illustrator e CapCut e um checklist final marcável. Visual preto, amarelo e branco, como um cartaz de varejo; também serve de cola ou cheat sheet imprimível.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600;700&family=Lora:wght@600&family=Lobster&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffffff;--ink:#141414;--mut:#555;--card:#f4f4f1;--line:#dcdcd6;--y:#ffc400;--r:#e30613;--k:#111;--soft:#fff6d6}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--mut:light-dark(#555,#b5b5b5);--card:light-dark(#f4f4f1,#1e1e1e);--line:light-dark(#dcdcd6,#333);--y:#ffc400;--r:#e30613;--k:#111;--soft:light-dark(#fff6d6,#2a2410)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(38px,7vw,64px);font-weight:800}
+h2{font-size:clamp(32px,5vw,48px);font-weight:800}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 .8em;max-width:68ch}
+.band{padding-block:clamp(28px,4vw,60px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.dark{background:var(--k);color:#f2f2f2}
+.dark .mut{color:#bdbdbd}
+.yel{background:var(--y);color:var(--k)}
+.mut{color:var(--mut)}
+.small{font-size:14px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:var(--card);border-radius:14px;padding:18px;break-inside:avoid}
+.card h3{margin-bottom:.25em}
+.card p{font-size:15px;margin:0 0 .4em}
+.card svg{width:100%;height:auto;display:block;margin-bottom:10px;border-radius:8px}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 10px;border-radius:99px;background:var(--y);color:var(--k);margin-bottom:8px}
+.tag.r{background:var(--r);color:#fff}
+.ex{background:var(--soft);border-left:0;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:15px}
+.ex b{color:#8a5a00;color:light-dark(#8a5a00,#ffc400)}
+nav{position:sticky;top:0;z-index:5;background:var(--y);color:var(--k)}
+nav .scroll{display:flex;gap:4px;padding:6px max(5vw,16px);max-width:1240px;margin:0 auto}
+nav a{color:var(--k);text-decoration:none;font-weight:700;padding:10px 12px;border-radius:8px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(0,0,0,.12);outline:none}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+/* hero */
+.hero{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center}}
+.hero .lead{font-size:18px;color:#dcdcdc}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:18px}
+.split div{border-radius:12px;padding:12px 14px;font-size:15px}
+.split b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:22px}
+.flow{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:center;background:#1d1d1d;border-radius:14px;padding:12px 14px;color:#f2f2f2;text-decoration:none}
+.step:hover{background:#262626}
+.step .n{width:56px;height:56px;border-radius:50%;background:var(--y);color:var(--k);display:grid;place-items:center;font:800 26px "Barlow Condensed",sans-serif}
+.step.hot .n{background:var(--r);color:#fff}
+.step b{font-family:"Barlow Condensed",sans-serif;font-size:24px;display:block;line-height:1.1;color:#fff}
+.step span{font-size:14px;color:#c7c7c7}
+/* lists */
+ol.big{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.big li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+ol.big li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--k);color:var(--y);display:grid;place-items:center;font:800 20px "Barlow Condensed",sans-serif}
+:root:not([data-theme=light]) ol.big li::before{background:#111;color:#ffc400;background:light-dark(#111,#ffc400);color:light-dark(#ffc400,#111)}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding:6px 0 6px 26px;position:relative;border-bottom:1px solid var(--line)}
+ul.tick li::before{content:"";position:absolute;left:4px;top:14px;width:10px;height:10px;background:var(--y);border-radius:2px;transform:rotate(45deg)}
+/* tree */
+.tree{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.tree{grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}}
+.node{border-radius:14px;padding:16px;position:relative}
+.node h3{font-size:26px}
+.node p{font-size:15px;margin:0}
+.arrow{font:800 22px "Barlow Condensed",sans-serif;opacity:.6}
+.derive{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.derive span{background:var(--k);color:var(--y);font-weight:700;padding:6px 12px;border-radius:99px;font-size:14px}
+/* type */
+.tspec{font-size:34px;line-height:1.1;margin-bottom:6px}
+.bars{display:grid;gap:6px}
+.bar{height:34px;border-radius:8px}
+.wheel{display:flex;gap:6px;margin-bottom:8px}
+.wheel i{flex:1;height:44px;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+.tbl{overflow-x:auto;background:var(--card);border-radius:14px}
+/* checklist */
+.ck{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ck fieldset{border:0;margin:0;padding:16px;background:var(--card);border-radius:14px;break-inside:avoid}
+.ck legend{font:800 24px "Barlow Condensed",sans-serif;padding:0;float:left;width:100%;margin-bottom:6px}
+.ck label{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer;font-size:15px;clear:both}
+.ck input{appearance:none;flex:none;width:24px;height:24px;border:2px solid var(--ink);border-radius:6px;margin:0;display:grid;place-items:center;cursor:pointer}
+.ck input:checked{background:var(--y);border-color:var(--y)}
+.ck input:checked::after{content:"";width:7px;height:12px;border:solid var(--k);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ck input:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.ck label:has(input:checked) span{color:var(--mut);text-decoration:line-through}
+.meter{height:14px;background:var(--card);border-radius:99px;overflow:hidden;margin:10px 0 6px}
+.meter i{display:block;height:100%;background:var(--y);width:0;transition:width .3s}
+button{font:700 16px Barlow,sans-serif;min-height:44px;padding:0 18px;border-radius:10px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--r);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+a{color:inherit}
+.prompt{display:grid;gap:8px}
+.prompt div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;background:var(--card);border-radius:10px;padding:10px 12px;font-size:15px}
+.prompt b{font-family:"Barlow Condensed",sans-serif;font-size:19px}
+@media(max-width:520px){.prompt div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{font-size:14px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.meter i{transition:none}}
+@media print{
+ :root{color-scheme:light}
+ nav,button{display:none}
+ body{font-size:12pt}
+ .band{padding:14pt 0}
+ .dark{background:#fff;color:#111}.dark .mut,.hero .lead{color:#444}
+ .step{background:#f1f1f1;color:#111}.step span{color:#444}
+ .card,.ck fieldset,.node{border:1px solid #ccc}
+ h2{break-after:avoid}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+/* site */
+.site{background:#000;color:#f2f2f2}
+.site .scroll{display:flex;gap:4px;align-items:center;padding:4px max(5vw,16px);max-width:1240px;margin:0 auto}
+.site a{color:#f2f2f2;text-decoration:none;font-weight:600;font-size:14px;padding:10px 10px;border-radius:8px;white-space:nowrap}
+.site a.brand{font:800 18px "Barlow Condensed",sans-serif;color:var(--y);margin-right:auto;padding-left:0}
+.site a[aria-current=page]{background:var(--y);color:var(--k)}
+.site a:hover,.site a:focus-visible{outline:2px solid var(--y);outline-offset:-2px}
+.next{display:flex;flex-wrap:wrap;gap:12px;margin-top:12px}
+.next a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:10px;background:var(--y);color:var(--k);font-weight:700;text-decoration:none}
+.next a.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+/* estilos artísticos */
+.sw{display:flex;gap:4px;margin:6px 0 10px}
+.sw i{flex:1;height:18px;border-radius:4px}
+.st dl{margin:0;font-size:15px}
+.st dt{font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);margin-top:8px}
+.st dd{margin:2px 0 0}
+.st .era{font-size:13px;color:var(--mut);margin:0 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:var(--card);border-radius:99px;padding:6px 12px;font-size:14px;font-weight:600}
+.yel .chips span,.dark .chips span{background:rgba(0,0,0,.12)}
+.dark .chips span{background:#262626;color:#eee}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
+.filters button{min-height:40px;font-size:15px;border-radius:99px;padding:0 14px}
+.filters button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:var(--k)}
+.card[hidden]{display:none}
+/* roteiro */
+.script{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,2fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.script>div{padding:10px 12px;border-bottom:1px solid var(--line)}
+.script>div:nth-child(odd){background:var(--card);font-weight:700}
+.script>div:nth-last-child(-n+2){border-bottom:0}
+.dual{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.q{font-family:"Barlow Condensed",sans-serif;font-size:26px;font-weight:800;line-height:1.1;margin:4px 0 6px}
+/* hub */
+.hub{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.hub a{display:block;text-decoration:none;border-radius:16px;padding:22px;color:inherit}
+.hub a .n{font:800 64px/1 "Barlow Condensed",sans-serif}
+.hub a h2{margin:.2em 0}
+.hub a:hover,.hub a:focus-visible{outline:3px solid var(--r);outline-offset:3px}
+@media print{.site,.filters,.next{display:none}}
+</style>
+</head>
+<body>
+<div class="site"><div class="scroll"><a class="brand" href="index.html">Guia criativo</a><a href="redacao.html">1 Redação</a><a href="direcao-de-arte.html" aria-current="page">2 Direção de arte</a><a href="fotografia.html">3 Fotografia</a></div></div>
+
+<header class="band dark">
+ <div class="in hero">
+  <div>
+   <span class="tag">Guia de consulta rápida</span>
+   <h1>Direção de arte, do briefing à peça pronta</h1>
+   <p class="lead">Antes de abrir o Photoshop, o Illustrator ou o CapCut, passe pelas 5 etapas ao lado. Cada uma leva a uma seção deste guia, e o checklist no fim confere a arte antes da entrega.</p>
+   <div class="split">
+    <div class="yel"><b>Diretor de arte</b>Faz a parte estratégica da comunicação visual.</div>
+    <div style="background:#2a2a2a;color:#eee"><b>Designer</b>Faz a parte prática. Design gráfico é comunicação visual.</div>
+   </div>
+  </div>
+  <div class="flow" aria-label="Processo criativo em 5 etapas">
+   <a class="step" href="#planejar"><span class="n">1</span><span><b>Briefing</b><span>O ponto de partida: o que o cliente precisa.</span></span></a>
+   <a class="step" href="#planejar"><span class="n">2</span><span><b>Preparação</b><span>Conhecer o cliente, estudar o assunto, interpretar o briefing, brainstorming.</span></span></a>
+   <a class="step" href="#planejar"><span class="n">3</span><span><b>Incubação</b><span>Largar tudo e fazer outra coisa. Ócio criativo.</span></span></a>
+   <a class="step hot" href="#conceito"><span class="n">4</span><span><b>Iluminação</b><span>Ideia, moodboard, paleta, tipografia, layout, rough, KV e todas as peças.</span></span></a>
+   <a class="step" href="#checklist"><span class="n">5</span><span><b>Verificação</b><span>Finalizar, entregar e apresentar a campanha.</span></span></a>
+  </div>
+ </div>
+</header>
+
+<nav aria-label="Seções"><div class="scroll">
+ <a href="#planejar">Planejar</a><a href="#conceito">Conceito</a><a href="#estilos">Estilos artísticos</a><a href="#fundamentos">Fundamentos</a><a href="#layout">Layout</a><a href="#tipografia">Tipografia</a><a href="#cor">Cor</a><a href="#imagens">Imagens</a><a href="#ferramentas">Nas ferramentas</a><a href="#formatos">Formatos</a><a href="#ia">Prompt de IA</a><a href="#checklist">Checklist</a>
+</div></nav>
+
+<!-- PLANEJAR -->
+<section class="band" id="planejar">
+ <div class="in">
+  <h2>1 a 3. Planeje antes de desenhar</h2>
+  <p>A estratégia vem primeiro. Se você não consegue dizer em uma frase o que a peça precisa fazer, ainda não é hora de abrir o programa.</p>
+  <div class="grid" style="margin-top:20px">
+   <div class="card">
+    <span class="tag">1. Briefing</span>
+    <h3>Leia e responda</h3>
+    <ul class="tick">
+     <li>Qual é o objetivo da peça?</li>
+     <li>Quem é o público?</li>
+     <li>Qual é o tom?</li>
+     <li>Qual formato, medida e canal?</li>
+     <li>Quais textos são obrigatórios?</li>
+    </ul>
+   </div>
+   <div class="card">
+    <span class="tag">2. Preparação</span>
+    <h3>Mergulhe no assunto</h3>
+    <ol class="big">
+     <li><span>Conheça o cliente.</span></li>
+     <li><span>Saiba a história e o mundo daquilo que vai fazer. Busque conhecimento na área.</span></li>
+     <li><span>Interprete o briefing.</span></li>
+     <li><span>Fase da ideia: brainstorming.</span></li>
+    </ol>
+   </div>
+   <div class="card">
+    <span class="tag">3. Incubação</span>
+    <h3>Solte a ideia</h3>
+    <p>Abandone tudo, relaxe e faça outra coisa. É o ócio criativo: a ideia amadurece enquanto você não está olhando pra ela.</p>
+    <p class="mut">Em prazo curto, nem que sejam 15 minutos longe da tela entre o brainstorming e o moodboard.</p>
+   </div>
+  </div>
+  <div class="ex"><b>Na Dimel:</b> o trabalho é quase sempre vender produto com preço (oferta, parcelamento, entrega). O público se divide entre o eletricista ou profissional de obra, que quer preço e confiança, e o cliente de casa ou reforma, que quer facilidade e visual. O tom é direto e promocional: preço grande, desconto em %, "10x sem juros". Exemplo do P1: objetivo em uma frase é <i>"vender o ventilador de coluna com preço e parcelamento lidos em 2 segundos"</i>.</div>
+ </div>
+</section>
+
+<!-- CONCEITO -->
+<section class="band yel" id="conceito">
+ <div class="in">
+  <h2>4. Iluminação: do conceito às peças</h2>
+  <p>Aqui a ideia vira visual. A ordem importa: cada etapa alimenta a próxima. O conceito costuma nascer junto com o redator: veja o <a href="redacao.html#ideias">guia de redação</a>. Para dar diversidade ao estilo, use os <a href="#estilos">estilos artísticos</a>.</p>
+  <div class="tree" style="margin-top:18px">
+   <div class="node" style="background:#111;color:#f2f2f2"><span class="arrow">Ideia</span><h3>Conceito visual</h3><p>A ideia visual que se quer passar e que vai se refletir em todas as peças da campanha.</p></div>
+   <div class="node" style="background:#fff;color:#111"><span class="arrow">Referências</span><h3>Moodboard</h3><p>Quadro que reúne as referências visuais da campanha: fundamentos, Gestalt, cores, tipografia, layout, imagens, ícones.</p></div>
+   <div class="node" style="background:#fff;color:#111"><span class="arrow">Rascunho</span><h3>Rough</h3><p>O rafe. Primeira coisa antes da parte prática: o layout e os princípios de design e Gestalt colocados no papel.</p></div>
+   <div class="node" style="background:#e30613;color:#fff"><span class="arrow">Peça mãe</span><h3>KV (Key Visual)</h3><p>A peça conceito: a principal da campanha, da qual todas as outras derivam.</p></div>
+  </div>
+  <div class="derive" aria-label="Peças derivadas do KV"><span>Post do feed</span><span>Story</span><span>Banner do site</span><span>Reels</span><span>PDV</span><span>Encarte</span></div>
+  <div class="grid" style="margin-top:22px">
+   <div class="card" style="background:#fff;color:#111">
+    <h3>Defina antes do rough</h3>
+    <ul class="tick"><li>Paleta de cores</li><li>Tipografia</li><li>Ícones e imagens</li><li>Layout</li><li>Quais princípios de Gestalt e de design vão guiar a peça</li></ul>
+   </div>
+   <div class="card" style="background:#fff;color:#111">
+    <h3>Alimente o moodboard sempre</h3>
+    <p>Busque referências o tempo todo, não só quando chega o projeto. Não se prenda ao estilo que você quer seguir nem ao segmento do cliente: tudo é fonte de inspiração, em plataformas físicas e online.</p>
+    <p style="font-size:14px">Eyecandy · Are.na · Vimeo · Love Song · Behance · Dribbble · ArtStation · Awwwards · Ads of the World · Clube de Criação · Pixel Show · Pinterest (cuidado: todo mundo pega referência dali e fica tudo igual)</p>
+   </div>
+   <div class="card" style="background:#111;color:#f2f2f2">
+    <h3>Na Dimel</h3>
+    <p style="color:#ddd">Campanha "Iluminação e Design": um conceito como <i>"a luz que transforma o ambiente"</i> vira o KV do banner da home (P3). Do KV saem o story, o post e o Reels de antes e depois (C2), todos com o mesmo fundo escuro, a mesma luz quente e o mesmo bloco de preço.</p>
+    <p class="small" style="color:#bbb">Conceito de exemplo, criado só para treino.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- ESTILOS -->
+<section class="band" id="estilos">
+ <div class="in">
+  <span class="tag">Da matéria de História da Arte</span>
+  <h2>Estilos artísticos para o conceito</h2>
+  <p>Na hora de definir o estilo criativo, não fique só no que está na moda. Cada estilo abaixo traz cor, composição, luz e sensação próprias. Pegue os <b>traços</b> (não a cópia da obra) e adapte à identidade do cliente.</p>
+  <div class="grid g3" style="margin:14px 0 6px">
+   <div class="card"><h3>1. Objetivo</h3><p>O que a peça precisa fazer sentir? Urgência, confiança, encanto, impacto, orgulho?</p></div>
+   <div class="card"><h3>2. Estilo</h3><p>Filtre abaixo pelo efeito que você quer e escolha um ou dois estilos de referência.</p></div>
+   <div class="card"><h3>3. Traços</h3><p>Leve para o moodboard só o que serve: paleta, tipo de luz, composição, textura, tipografia.</p></div>
+  </div>
+  <div class="filters" role="group" aria-label="Filtrar estilos pelo efeito">
+   <button type="button" data-f="todos" aria-pressed="true">Todos</button>
+   <button type="button" data-f="oferta" aria-pressed="false">Oferta e energia</button>
+   <button type="button" data-f="sofisticado" aria-pressed="false">Sofisticado</button>
+   <button type="button" data-f="emocao" aria-pressed="false">Emoção e drama</button>
+   <button type="button" data-f="leve" aria-pressed="false">Leve e alegre</button>
+   <button type="button" data-f="impacto" aria-pressed="false">Impacto criativo</button>
+   <button type="button" data-f="brasil" aria-pressed="false">Brasilidade</button>
+  </div>
+  <div class="grid" id="estilosGrid"></div>
+  <div class="ex"><b>Cuidado:</b> o Futurismo teve ligação com o fascismo e o Barroco foi usado pela Igreja para persuadir. Use a estética (velocidade, contraste), nunca a ideologia.</div>
+  <p class="small mut" style="margin-top:10px">Baseado nos slides do Prof. Diego Ramos (Arte e Design) e no seu resumo da G1. As ideias "Na Dimel" são exemplos para treino.</p>
+ </div>
+</section>
+
+<!-- FUNDAMENTOS -->
+<section class="band" id="fundamentos">
+ <div class="in">
+  <h2>Os 4 princípios de design</h2>
+  <p>Valem dentro da arte e também entre as peças da campanha. A repetição, por exemplo, faz as peças seguirem um padrão e cria coerência entre elas.</p>
+  <div class="grid g3" style="margin-top:16px" id="principios"></div>
+
+  <h2 style="margin-top:40px">Os 7 princípios da Gestalt</h2>
+  <p>Como o olho agrupa e completa o que vê. Use de propósito na composição.</p>
+  <div class="grid g3" style="margin-top:16px" id="gestalt"></div>
+ </div>
+</section>
+
+<!-- LAYOUT -->
+<section class="band" id="layout" style="background:var(--card)">
+ <div class="in">
+  <h2>Composição e layout</h2>
+  <p>Layout é a organização da arte para gerar uma melhor recepção visual. Cinco pontos fazem um bom layout:</p>
+  <div class="grid g3" style="margin-top:16px" id="lay"></div>
+  <div class="ex"><b>Na Dimel (P1):</b> hierarquia = produto primeiro, preço em segundo, depois chamada e rodapé. Margem de 60 px como espaço em branco de segurança, e nenhum texto encostando nela. No story, 250 px livres no topo e 340 px na base, por causa da interface do Instagram.</div>
+ </div>
+</section>
+
+<!-- TIPOGRAFIA -->
+<section class="band" id="tipografia">
+ <div class="in">
+  <h2>Tipografia: a forma visual da ideia escrita</h2>
+  <p><b>Retórica tipográfica:</b> adeque a letra ao máximo à proposta do conteúdo, para reforçá-lo. Dá para combinar tipos, mas com cuidado para ficar harmonioso.</p>
+  <div class="grid g3" style="margin-top:16px">
+   <div class="card"><div class="tspec" style="font-family:Lora,Georgia,serif">Serifa</div><h3>Com serifa</h3><p>Tem os "pezinhos" nas pontas.</p></div>
+   <div class="card"><div class="tspec" style="font-family:Barlow,Arial,sans-serif;font-weight:700">Sem serifa</div><h3>Sem serifa</h3><p>Pontas retas, sem acabamento.</p></div>
+   <div class="card"><div class="tspec" style="font-family:Lobster,cursive">Fantasia</div><h3>Decorativa ou fantasia</h3><p>Desenho próprio, chamativo. Use pouco.</p></div>
+   <div class="card"><div class="tspec" style="font-family:Caveat,cursive">Manuscrita</div><h3>Manuscrita ou cursiva</h3><p>Imita a escrita à mão.</p></div>
+  </div>
+  <h3 style="margin-top:28px">Outras características</h3>
+  <div class="grid g3">
+   <div class="card"><div class="tspec" style="font-family:'Barlow Condensed';font-weight:800">Aa <span style="font-family:Barlow;font-weight:400">Aa</span></div><h3>Família</h3><p>O conjunto de variações de uma mesma fonte.</p></div>
+   <div class="card"><div class="tspec"><span style="font-weight:400">A</span> <span style="font-weight:600">A</span> <span style="font-weight:700">A</span> <span style="font-family:'Barlow Condensed';font-weight:800">A</span></div><h3>Peso</h3><p>Da mais fina à mais grossa (regular, semibold, bold…).</p></div>
+   <div class="card"><div class="tspec"><span style="font-family:'Barlow Condensed';font-weight:600">LARGURA</span> <span style="font-weight:600;font-size:24px">LARGURA</span></div><h3>Largura</h3><p>Condensada ou expandida. Condensada cabe mais em pouco espaço.</p></div>
+   <div class="card"><div class="tspec" style="font-weight:700"><span style="letter-spacing:-.06em">AVATAR</span><br><span style="letter-spacing:.12em">AVATAR</span></div><h3>Kerning</h3><p>O espaço entre letras. Confira em títulos grandes.</p></div>
+   <div class="card"><div style="font-size:15px;line-height:1.05;margin-bottom:8px">Entrelinha apertada demais dificulta a leitura do texto.</div><div style="font-size:15px;line-height:1.7;margin-bottom:8px">Entrelinha confortável deixa o texto respirar.</div><h3>Entrelinha</h3><p>O espaço entre as linhas.</p></div>
+  </div>
+  <div class="ex"><b>Na Dimel:</b> o preço pede uma sem serifa bold condensada (lê rápido e cabe grande); o "R$" vai pequeno e o valor grande. O "De R$ 249,90" fica riscado, menor e em cinza. É retórica tipográfica a serviço da oferta.</div>
+ </div>
+</section>
+
+<!-- COR -->
+<section class="band dark" id="cor">
+ <div class="in">
+  <h2>Cores</h2>
+  <p class="mut">Cada cor representa algo diferente. Defina a paleta (as cores que serão usadas no projeto) e veja o efeito que elas dão combinadas.</p>
+  <div class="grid" style="margin-top:16px">
+   <div class="card" style="background:#1d1d1d">
+    <h3>Modos de cor</h3>
+    <svg viewBox="0 0 260 120" role="img" aria-label="RGB aditivo e CMYK subtrativo">
+     <rect width="260" height="120" fill="#000"/>
+     <g style="mix-blend-mode:screen"><circle cx="50" cy="48" r="30" fill="#f00"/><circle cx="80" cy="48" r="30" fill="#0f0" style="mix-blend-mode:screen"/><circle cx="65" cy="74" r="30" fill="#00f" style="mix-blend-mode:screen"/></g>
+     <rect x="130" width="130" height="120" fill="#fff"/>
+     <circle cx="180" cy="48" r="30" fill="#0ff"/><circle cx="210" cy="48" r="30" fill="#f0f" style="mix-blend-mode:multiply"/><circle cx="195" cy="74" r="30" fill="#ff0" style="mix-blend-mode:multiply"/>
+    </svg>
+    <p><b>RGB</b> (esquerda): cores aditivas. Quanto mais cor por cima, mais clara fica. É a tela: digital, redes, site.</p>
+    <p><b>CMYK</b> (direita): cores subtrativas. Quanto mais cor se combina, mais escura fica. É a impressão: PDV, cartaz, encarte.</p>
+   </div>
+   <div class="card" style="background:#1d1d1d">
+    <h3>Propriedades da cor</h3>
+    <p class="small mut">Matiz: a cor</p>
+    <div class="bar" style="background:linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)"></div>
+    <p class="small mut" style="margin-top:10px">Valor: brilho, mais perto do preto ou do branco</p>
+    <div class="bar" style="background:linear-gradient(90deg,#000,#ffc400,#fff)"></div>
+    <p class="small mut" style="margin-top:10px">Saturação: intensidade, o quão pura ela é</p>
+    <div class="bar" style="background:linear-gradient(90deg,#8a8a8a,#ffc400)"></div>
+   </div>
+   <div class="card" style="background:#1d1d1d">
+    <h3>Harmonia das cores</h3>
+    <p class="small mut">Análogo: vizinhas no círculo cromático</p>
+    <div class="wheel"><i style="background:#ff6a00"></i><i style="background:#ffc400"></i><i style="background:#c8e000"></i></div>
+    <p class="small mut">Monocromático: uma cor em vários tons</p>
+    <div class="wheel"><i style="background:#5c4300"></i><i style="background:#a37a00"></i><i style="background:#ffc400"></i><i style="background:#ffe48a"></i></div>
+    <p class="small mut">Tríade: três cores equidistantes</p>
+    <div class="wheel"><i style="background:#ffc400"></i><i style="background:#00c4ff"></i><i style="background:#c400ff"></i></div>
+    <p class="small mut">Complementar: opostas no círculo</p>
+    <div class="wheel"><i style="background:#ffc400"></i><i style="background:#003cff"></i></div>
+   </div>
+  </div>
+  <div class="ex" style="background:#2a2410;color:#eee"><b>Na Dimel:</b> a paleta provisória do treino é preto, amarelo "energia" #FFC400 e branco, com vermelho #E30613 só no selo de desconto. Troque pelos hex reais assim que tirar as cores do @dimeletricos com o conta-gotas. Peça de rede em RGB; cartaz de PDV (I3) em CMYK.</div>
+ </div>
+</section>
+
+<!-- IMAGENS -->
+<section class="band" id="imagens">
+ <div class="in">
+  <h2>Como escolher boas imagens</h2>
+  <div class="grid g3" style="margin-top:12px">
+   <div class="card"><svg viewBox="0 0 200 90"><circle cx="50" cy="45" r="26" fill="var(--y)"/><text x="88" y="52" font-size="26" font-weight="800" fill="currentColor">+</text><rect x="118" y="22" width="44" height="46" rx="6" fill="var(--r)"/><text x="167" y="52" font-size="20" fill="currentColor"></text></svg><h3>Associação de ideias</h3><p>Junte duas ideias numa imagem que comunique a junção delas.</p></div>
+   <div class="card"><svg viewBox="0 0 200 90"><path d="M100 10a28 28 0 0 1 18 49v11h-36V59a28 28 0 0 1 18-49z" fill="var(--y)"/><rect x="84" y="73" width="32" height="7" rx="3" fill="currentColor"/></svg><h3>Metáfora</h3><p>Uma coisa que representa outra. A lâmpada acesa como "ideia".</p></div>
+   <div class="card"><svg viewBox="0 0 200 90"><rect x="14" y="14" width="80" height="62" rx="8" fill="var(--y)"/><rect x="108" y="24" width="78" height="10" rx="3" fill="currentColor"/><rect x="108" y="42" width="60" height="8" rx="3" fill="currentColor" opacity=".5"/><rect x="108" y="56" width="68" height="8" rx="3" fill="currentColor" opacity=".5"/></svg><h3>Texto + imagem</h3><p>Combine texto e imagem que se explicam um ao outro.</p></div>
+  </div>
+  <div class="ex"><b>Na Dimel:</b> "CALOR? A DIMEL RESOLVE." + ventilador é texto e imagem se explicando. O Reels de antes e depois (C2) usa a metáfora da luz acendendo como transformação do ambiente.</div>
+ </div>
+</section>
+
+<!-- FERRAMENTAS -->
+<section class="band" id="ferramentas" style="background:var(--card)">
+ <div class="in">
+  <h2>Na hora de executar</h2>
+  <div class="grid" style="margin-top:12px">
+   <div class="card" style="background:var(--bg)"><h3>Abrir x inserir</h3><p><b>Abrir:</b> AI e PSD.<br><b>Inserir:</b> JPEG, PNG, PDF.</p></div>
+   <div class="card" style="background:var(--bg)"><h3>Vetorização</h3><p>Dá para vetorizar qualquer tipo de imagem para manter a qualidade em diferentes tamanhos.</p></div>
+   <div class="card" style="background:var(--bg)"><h3>Resolução</h3><p>Alta resolução carrega mais informação. <b>DPI</b> para imagens impressas, <b>PPI</b> para digitais. Diminuir os pixels não prejudica a imagem; aumentar pode.</p></div>
+   <div class="card" style="background:var(--bg)"><h3>Edição não destrutiva</h3><ul class="tick"><li>Objetos inteligentes</li><li>Máscaras de camada</li><li>Camadas de ajuste</li><li>Retoque numa camada separada</li></ul></div>
+  </div>
+  <h3 style="margin-top:28px">Onde cada conceito vive em cada programa</h3>
+  <div class="tbl"><table class="stack">
+   <thead><tr><th>Conceito</th><th>Photoshop</th><th>Illustrator</th><th>CapCut</th></tr></thead>
+   <tbody>
+    <tr><td><b>Alinhamento e margem</b></td><td>Guias de margem no novo documento; barra de alinhar da ferramenta Mover</td><td>Painel Alinhar em relação à prancheta</td><td>Guias de encaixe ao arrastar texto e sobreposições</td></tr>
+    <tr><td><b>Hierarquia</b></td><td>Tamanho e peso no painel Caractere; ordem das camadas</td><td>Estilos de parágrafo e de caractere</td><td>Uma mensagem por tela; o principal entra primeiro</td></tr>
+    <tr><td><b>Repetição</b></td><td>Objetos inteligentes reaproveitados entre peças</td><td>Amostras globais e símbolos (selos, ícones)</td><td>Salvar o projeto como modelo</td></tr>
+    <tr><td><b>Paleta</b></td><td>Painel Amostras</td><td>Amostras globais; Recolorir Arte para testar</td><td>Cor do texto e do fundo pelo hex</td></tr>
+    <tr><td><b>Contraste</b></td><td>Camadas de ajuste (Curvas, Matiz/Saturação)</td><td>Cor chapada e contorno</td><td>Ajuste de cor (exposição, temperatura)</td></tr>
+    <tr><td><b>Não destrutivo</b></td><td>Objetos inteligentes, máscaras, ajustes</td><td>Cópia editável do texto antes de criar contornos</td><td>Keyframes e ajustes sem mexer no original</td></tr>
+   </tbody>
+  </table></div>
+  <p class="small mut" style="margin-top:8px">Caminhos tirados dos seus briefings de treino e do guia de Photoshop.</p>
+ </div>
+</section>
+
+<!-- FORMATOS -->
+<section class="band" id="formatos">
+ <div class="in">
+  <h2>Formatos: redes, PDV e vídeo</h2>
+  <div class="grid">
+   <div class="card">
+    <span class="tag">SRS: sites de redes sociais</span>
+    <h3>Adapte, não copie</h3>
+    <p>O mesmo conteúdo é adaptado ao formato de cada rede. Os formatos mudam com frequência: confira sempre.</p>
+    <svg viewBox="0 0 260 120" role="img" aria-label="Formatos de feed, story e banner">
+     <rect x="10" y="20" width="64" height="80" rx="4" fill="var(--y)"/><text x="42" y="114" font-size="11" text-anchor="middle" fill="currentColor">Feed 4:5</text>
+     <rect x="92" y="6" width="54" height="96" rx="4" fill="currentColor" opacity=".85"/><rect x="92" y="6" width="54" height="12" fill="var(--r)" opacity=".8"/><rect x="92" y="85" width="54" height="17" fill="var(--r)" opacity=".8"/><text x="119" y="114" font-size="11" text-anchor="middle" fill="currentColor">Story 9:16</text>
+     <rect x="162" y="40" width="90" height="28" rx="4" fill="var(--y)"/><text x="207" y="84" font-size="11" text-anchor="middle" fill="currentColor">Banner site</text>
+    </svg>
+    <p class="small mut">Treino Dimel: feed 1080×1350, story e Reels 1080×1920 (áreas em vermelho livres), banner 1920×600 + versão 800×800.</p>
+   </div>
+   <div class="card">
+    <span class="tag">PDV: ponto de venda</span>
+    <h3>Peça perto do produto</h3>
+    <p>Chama atenção para o produto onde ele é vendido. <b>Merchandising</b> é posicionar bem o produto no PDV; <b>comunicação visual</b> é transmitir informação pela visão, um dos primeiros contatos que temos com o mundo.</p>
+    <ul class="tick">
+     <li><b>Móbile:</b> pendurado numa cordinha, girando.</li>
+     <li><b>Stopper:</b> fixado em prateleiras e vitrines.</li>
+     <li><b>Wobbler:</b> balança em prateleiras e produtos; bom em alto tráfego.</li>
+     <li><b>Display expositor:</b> acomoda o produto de forma criativa.</li>
+     <li><b>Display de mesa ou balcão:</b> para cartões, folhetos etc.</li>
+     <li><b>Adesivo de chão:</b> direciona o consumidor até o produto.</li>
+    </ul>
+   </div>
+   <div class="card">
+    <span class="tag">Vídeo</span>
+    <h3>Storyboard</h3>
+    <p>A ilustração de cada cena do roteiro, para dar uma ideia visual do produto final. Faça antes de abrir o CapCut.</p>
+    <svg viewBox="0 0 260 70" role="img" aria-label="Quatro quadros de storyboard">
+     <g fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="56" height="44" rx="4"/><rect x="68" y="6" width="56" height="44" rx="4"/><rect x="132" y="6" width="56" height="44" rx="4"/><rect x="196" y="6" width="56" height="44" rx="4"/></g>
+     <text x="32" y="33" font-size="11" font-weight="700" text-anchor="middle" fill="currentColor">CALOR?</text>
+     <circle cx="96" cy="28" r="12" fill="var(--y)"/>
+     <rect x="140" y="20" width="40" height="16" rx="4" fill="var(--r)"/>
+     <text x="224" y="33" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor">WhatsApp</text>
+     <g font-size="10" fill="currentColor" text-anchor="middle" opacity=".7"><text x="32" y="64">0-2 s</text><text x="96" y="64">2-7 s</text><text x="160" y="64">7-12 s</text><text x="224" y="64">12-15 s</text></g>
+    </svg>
+    <p class="small mut">O roteiro do Reels de oferta (C1) em 4 quadros.</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- IA -->
+<section class="band" id="ia" style="background:var(--card)">
+ <div class="in">
+  <h2>Prompt de imagem para IA</h2>
+  <p>Monte o prompt nesta estrutura. Papel e avisos são opcionais.</p>
+  <div class="prompt" style="margin-top:12px">
+   <div style="background:var(--bg)"><b>1. Papel</b><span>Você é um(a) designer e produtor de conteúdo de um curso de publicidade…</span></div>
+   <div style="background:var(--bg)"><b>2. Objetivo</b><span>…e sua tarefa é criar uma imagem para a capa de um carrossel do Instagram sobre contraste.</span></div>
+   <div style="background:var(--bg)"><b>3. Formato</b><span>Gere um retrato monocromático elegante de uma mulher com blazer preto e óculos de sol laranja, contra um fundo de grandes círculos contrastantes em laranja e preto. Estética chique e contemporânea.</span></div>
+   <div style="background:var(--bg)"><b>4. Avisos</b><span>Sem apelo de venda explícito.</span></div>
+   <div style="background:var(--bg)"><b>5. Contexto</b><span>O objetivo é dar visibilidade ao curso e gerar engajamento com pílulas de conhecimento. Público: alunos e interessados. Tom descontraído, com domínio técnico.</span></div>
+  </div>
+  <p class="small mut" style="margin-top:10px">Exemplo do seu resumo, organizado nas 5 partes.</p>
+ </div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="band" id="checklist">
+ <div class="in">
+  <div class="row"><h2 style="margin:0">5. Checklist final</h2><button id="reset" type="button">Limpar marcações</button></div>
+  <div class="meter" aria-hidden="true"><i id="bar"></i></div>
+  <p class="small mut" id="count">0 itens marcados</p>
+  <form class="ck" id="ck"></form>
+ </div>
+</section>
+
+<footer class="band dark">
+ <div class="in">
+  <p class="mut">Feito a partir dos seus documentos "Direção de Arte e Design Gráfico (resumo de tudo)" e "Processo criativo: direção de arte e design gráfico". Os exemplos da Dimel vêm do seu roteiro "Briefings de treino estilo Dimel" e são só para treino. Os estilos artísticos vêm dos slides de Arte e Design (Prof. Diego Ramos) e do seu resumo da G1.</p>
+  <div class="next"><a class="ghost" href="redacao.html">← Redação publicitária</a><a href="fotografia.html">Próximo: Fotografia →</a></div>
+ </div>
+</footer>
+
+<script>
+{
+const Y='var(--y)',R='var(--r)',C='currentColor';
+const card=(svg,t,p)=>`<div class="card"><svg viewBox="0 0 200 110" role="img" aria-label="${t}">${svg}</svg><h3>${t}</h3><p>${p}</p></div>`;
+const bars=(x,ys,ws)=>ys.map((y,i)=>`<rect x="${x[i]??x}" y="${y}" width="${ws[i]}" height="10" rx="3" fill="${C}" opacity="${i?0.45:1}"/>`).join('');
+
+const principios=[
+ [`<rect x="16" y="14" width="40" height="40" rx="6" fill="${Y}"/>${bars(16,[64,80,94],[150,120,90])}<line x1="16" y1="6" x2="16" y2="106" stroke="${R}" stroke-dasharray="4 3"/>`,'Alinhamento','Tudo parte de uma mesma linha. Nada é colocado ao acaso.'],
+ [`<rect width="200" height="110" fill="#111"/><text x="100" y="64" font-size="40" font-weight="800" fill="#ffc400" text-anchor="middle" font-family="Barlow Condensed">-30%</text><text x="100" y="88" font-size="12" fill="#888" text-anchor="middle">o resto fica discreto</text>`,'Contraste','Diferença forte de tamanho, cor ou peso destaca o que importa.'],
+ [`<circle cx="30" cy="30" r="10" fill="${Y}"/>${bars([48,48],[22,34],[70,50])}<circle cx="30" cy="80" r="10" fill="${Y}"/>${bars([48,48],[72,84],[70,50])}`,'Proximidade','Elementos relacionados ficam juntos; grupos diferentes, separados.'],
+ [[30,100,170].map(x=>`<rect x="${x-26}" y="18" width="52" height="74" rx="6" fill="none" stroke="${C}" stroke-width="2"/><circle cx="${x}" cy="42" r="12" fill="${Y}"/><rect x="${x-18}" y="64" width="36" height="12" rx="3" fill="${R}"/>`).join(''),'Repetição','O mesmo padrão volta na arte e entre as peças, criando coerência.']
+];
+
+const dots=(pts,f)=>pts.map(([x,y,s])=>s?`<rect x="${x-7}" y="${y-7}" width="14" height="14" fill="${f||C}"/>`:`<circle cx="${x}" cy="${y}" r="7" fill="${f||C}"/>`).join('');
+const gestalt=[
+ [`<circle cx="60" cy="55" r="32" fill="${Y}"/><path d="M130 30l30 8-6 20 22 14-28 14-12-18-14 6z" fill="${C}" opacity=".4"/>`,'Pregnância da forma','Quanto mais simples e clara a forma, mais rápido é lida (alta, média ou baixa).'],
+ [[0,1,2,3,4].flatMap(c=>[0,1,2].map(r=>[30+c*35,25+r*30,c%2])).map(([x,y,s])=>s?`<rect x="${x-8}" y="${y-8}" width="16" height="16" fill="${Y}"/>`:`<circle cx="${x}" cy="${y}" r="8" fill="${C}"/>`).join(''),'Semelhança','Elementos parecidos (cor, forma) são vistos como um grupo.'],
+ [`<rect x="20" y="20" width="70" height="70" rx="8" fill="${C}" opacity=".85"/><circle cx="145" cy="55" r="35" fill="${Y}"/>`,'Segregação','A capacidade de separar e identificar cada elemento da composição.'],
+ [[0,1,2,3,4,5].map(i=>{const a=i*60+8,b=a+44,r=36,cx=100,cy=55,p=d=>[cx+r*Math.cos(d*Math.PI/180),cy+r*Math.sin(d*Math.PI/180)];const[x1,y1]=p(a),[x2,y2]=p(b);return`<path d="M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}" fill="none" stroke="${Y}" stroke-width="10" stroke-linecap="round"/>`}).join(''),'Fechamento','O olho completa a forma mesmo com partes faltando.'],
+ [Array.from({length:11},(_,i)=>{const x=14+i*17,y=55-34*Math.sin(i/10*Math.PI*1.6);return`<circle cx="${x}" cy="${y.toFixed(1)}" r="6" fill="${i%2?C:Y}"/>`}).join(''),'Continuidade','O olho segue linhas e caminhos: use para guiar a leitura.'],
+ [dots([[30,35],[50,35],[30,55],[50,55],[30,75],[50,75]],Y)+dots([[130,35],[150,35],[170,35],[130,55],[150,55],[170,55]]),'Proximidade','O mesmo princípio de design: o que está perto parece junto.'],
+ [`<rect x="40" y="10" width="120" height="90" rx="8" fill="${C}"/><path d="M70 45h40V30l30 25-30 25V65H70z" fill="var(--bg)"/>`,'Espaço negativo','O vazio também desenha. Aqui a seta é o fundo.']
+];
+
+const lay=[
+ [`<rect x="14" y="12" width="90" height="86" rx="8" fill="${Y}"/><text x="59" y="62" font-size="13" text-anchor="middle" font-weight="700" fill="#111">produto</text><rect x="116" y="20" width="72" height="34" rx="6" fill="${R}"/><text x="152" y="42" font-size="14" text-anchor="middle" fill="#fff" font-weight="800">R$ 189</text>${bars([116,116],[66,84],[70,50])}`,'Hierarquia visual','Defina o que é visto primeiro, segundo e terceiro.'],
+ [`<path d="M20 22h160L20 88h160" fill="none" stroke="${Y}" stroke-width="6" stroke-linejoin="round"/><circle cx="20" cy="22" r="8" fill="${R}"/><path d="M172 80l12 8-12 8" fill="none" stroke="${C}" stroke-width="3"/>`,'Ordem de leitura','O olho lê em Z ou F, da esquerda para a direita e de cima para baixo.'],
+ [`<rect x="6" y="6" width="188" height="98" rx="6" fill="none" stroke="${C}" stroke-width="2"/><rect x="24" y="22" width="152" height="66" rx="4" fill="none" stroke="${R}" stroke-dasharray="5 4"/><rect x="60" y="40" width="80" height="30" rx="4" fill="${Y}"/>`,'Espaço em branco','Respiro ao redor dos elementos. Margem não é desperdício.'],
+ [`<rect x="14" y="20" width="44" height="56" rx="4" fill="${Y}"/><rect x="74" y="8" width="44" height="78" rx="4" fill="${C}" opacity=".8"/><rect x="132" y="34" width="58" height="34" rx="4" fill="${Y}"/>`,'Formato','O suporte (feed, story, banner, cartaz) define a composição.'],
+ [`<line x1="100" y1="8" x2="100" y2="102" stroke="${R}" stroke-dasharray="4 3"/><rect x="20" y="30" width="60" height="50" rx="6" fill="${Y}"/><rect x="120" y="30" width="60" height="50" rx="6" fill="${Y}"/>`,'Equilíbrio simétrico','Os dois lados espelhados. Passa estabilidade.'],
+ [`<line x1="100" y1="8" x2="100" y2="102" stroke="${R}" stroke-dasharray="4 3"/><rect x="14" y="16" width="80" height="80" rx="8" fill="${Y}"/><circle cx="140" cy="40" r="10" fill="${C}"/><circle cx="168" cy="72" r="16" fill="${C}"/>`,'Equilíbrio assimétrico','Pesos diferentes que se compensam. Mais dinâmico.']
+];
+
+const $=id=>document.getElementById(id);
+$('principios').innerHTML=principios.map(a=>card(...a)).join('');
+$('gestalt').innerHTML=gestalt.map(a=>card(...a)).join('');
+$('lay').innerHTML=lay.map(a=>card(...a)).join('');
+const estilos=[
+ ['Renascimento','Itália, séc. XIV a XVI','sofisticado',['#7a4a2a','#c9a227','#2f4a6b','#e9dcc0'],
+  'Perspectiva com ponto de fuga, composição em pirâmide, simetria, equilíbrio, sfumato, anatomia realista. O ser humano no centro.',
+  'Marca que quer passar ordem, tradição, harmonia e qualidade clássica.',
+  'Luminária com ponto de fuga no centro do ambiente, tudo simétrico.',
+  `<rect width="200" height="110" fill="#e9dcc0"/><path d="M0 110L100 46 200 110" fill="#c9a227" opacity=".5"/><path d="M0 0L100 46 200 0" fill="#2f4a6b" opacity=".35"/><path d="M70 100L100 40 130 100z" fill="#7a4a2a"/>`],
+ ['Maneirismo','Itália, séc. XVI','emocao',['#4f6d5a','#b9a6c9','#d7c2a0','#2b2b3a'],
+  'O contrário do Renascimento: o ser humano em dúvida. Figuras alongadas, poses torcidas, composição instável e cores frias e estranhas.',
+  'Moda e campanhas que querem estranhar e quebrar o "perfeito".',
+  'Pouco indicado para varejo; serve para uma ação conceitual.',
+  `<rect width="200" height="110" fill="#d7c2a0"/><path d="M60 105C70 70 50 40 72 6" stroke="#2b2b3a" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M130 105C120 60 150 40 132 8" stroke="#4f6d5a" stroke-width="12" fill="none" stroke-linecap="round"/>`],
+ ['Barroco','Europa e Brasil, séc. XVII','emocao sofisticado',['#0d0d0d','#c9a227','#8b1a1a','#1f3b73'],
+  'Claro-escuro forte (Caravaggio), diagonais, movimento, curvas, dourado, o momento mais dramático da cena. Emoção acima da razão, retórica da imagem.',
+  'Lançamento dramático, produto "revelado" por um feixe de luz no escuro.',
+  'Lustre ou luminária acesa num fundo preto, luz dura vindo de um lado.',
+  `<rect width="200" height="110" fill="#0d0d0d"/><path d="M0 0L140 110H60z" fill="#c9a227" opacity=".35"/><circle cx="110" cy="70" r="20" fill="#c9a227"/><path d="M20 100Q60 40 120 20" stroke="#8b1a1a" stroke-width="6" fill="none"/>`],
+ ['Rococó','França, séc. XVIII','leve sofisticado',['#f3d6dc','#cfe3e8','#e8d9a8','#ffffff'],
+  'O Barroco levado ao exagero, mas leve: tons pastéis e dourado, conchas, laços, flores, guirlandas, curvas delicadas, intimidade.',
+  'Datas como Dia das Mães, produtos de decoração delicada, público feminino clássico.',
+  'Kit de iluminação decorativa para quarto com moldura ornamental em pastel.',
+  `<rect width="200" height="110" fill="#fff"/><circle cx="100" cy="55" r="34" fill="#f3d6dc"/><path d="M40 55c0-20 30-20 30 0s-30 20-30 0M130 55c0-20 30-20 30 0s-30 20-30 0" fill="none" stroke="#e8d9a8" stroke-width="5"/><circle cx="100" cy="55" r="14" fill="#cfe3e8"/>`],
+ ['Romantismo','Europa, final do séc. XVIII e XIX','emocao leve',['#3d5a3a','#d9a441','#7d9fbf','#f2e6c9'],
+  'Fuga da realidade ruim: natureza, jardins, verde, céus amplos, sentimentos, idealização e nostalgia.',
+  'Sustentabilidade, casa de campo, campanhas afetivas e de memória.',
+  'Iluminação de jardim ao entardecer, clima de "refúgio".',
+  `<rect width="200" height="110" fill="#7d9fbf"/><circle cx="150" cy="38" r="16" fill="#d9a441"/><path d="M0 80Q60 50 120 78T200 70V110H0z" fill="#3d5a3a"/>`],
+ ['Realismo e Naturalismo','Europa, séc. XIX (industrialização)','emocao',['#5b5247','#8c8273','#3f4a52','#d5ccbd'],
+  'A realidade como ela é, muitas vezes a parte dura. O Naturalismo põe ainda mais detalhe. Tons terrosos, cenas de trabalho e cotidiano.',
+  'Campanha de verdade e confiança: o profissional real, sem glamour.',
+  'O eletricista no meio da obra, mãos sujas, ferramenta Dimel na mão.',
+  `<rect width="200" height="110" fill="#d5ccbd"/><rect x="0" y="70" width="200" height="40" fill="#8c8273"/><rect x="80" y="30" width="30" height="60" rx="6" fill="#5b5247"/><circle cx="95" cy="22" r="10" fill="#3f4a52"/>`],
+ ['Impressionismo','França, séc. XIX','leve',['#9cc5e6','#f6d36b','#f2a1a1','#b6d7a8'],
+  'A luz do sol num instante: pinceladas curtas, sem contornos nítidos, sombras coloridas, evita o preto, cenas do cotidiano ao ar livre. Influenciado pela fotografia.',
+  'Verão, lazer, momentos leves e espontâneos; turismo, bebidas, moda.',
+  'Varanda iluminada no fim de tarde com luz natural e quente.',
+  [...Array(40)].map((_,i)=>`<rect x="${(i*37)%196}" y="${(i*23)%104}" width="14" height="6" rx="3" fill="${['#9cc5e6','#f6d36b','#f2a1a1','#b6d7a8'][i%4]}"/>`).join('')],
+ ['Pós-impressionismo','Europa, 1886 até o Cubismo','leve emocao',['#1d3f8a','#f2c230','#3a7d44','#e8742c'],
+  'Supera o Impressionismo trazendo emoção e estrutura: pontilhismo (Seurat), pinceladas em espiral (Van Gogh), cores chapadas (Gauguin), formas sólidas (Cézanne).',
+  'Peças com textura e personalidade, ilustração autoral.',
+  'Céu em pinceladas de "Noite estrelada" sobre uma vitrine iluminada.',
+  `<rect width="200" height="110" fill="#1d3f8a"/>${[30,80,130,170].map((x,i)=>`<circle cx="${x}" cy="${30+(i%2)*20}" r="10" fill="none" stroke="#f2c230" stroke-width="4"/>`).join('')}<path d="M0 95Q50 75 100 95T200 92V110H0z" fill="#3a7d44"/>`],
+ ['Art nouveau','Europa, virada para o séc. XX','sofisticado leve',['#6b8f5e','#c99a4b','#e9dfc7','#5a3e2b'],
+  'Burgueses usando a indústria para produzir com cara de artesanal. Curvas orgânicas, flores, cabelos e plantas que viram ornamento, molduras decorativas.',
+  'Cosméticos, cafés, marcas artesanais e naturais.',
+  'Arandela com moldura de folhas e ramos em volta do produto.',
+  `<rect width="200" height="110" fill="#e9dfc7"/><path d="M20 105C20 40 60 20 100 20S180 40 180 105" fill="none" stroke="#6b8f5e" stroke-width="5"/><path d="M100 20c-10 20 10 30 0 50" stroke="#c99a4b" stroke-width="4" fill="none"/><circle cx="100" cy="78" r="12" fill="#c99a4b"/>`],
+ ['Art déco','Anos 1920 e 1930','sofisticado',['#111111','#c9a227','#1c4b4b','#f2efe6'],
+  'A vida de cinema: geometria, simetria, leques e raios, preto e dourado, linhas mais racionais e menos detalhe que o Art nouveau.',
+  'Premium, festas, réveillon, hotéis, bebidas, luxo.',
+  'Linha de lustres premium em preto e dourado com raios de luz geométricos.',
+  `<rect width="200" height="110" fill="#111"/>${[...Array(9)].map((_,i)=>`<path d="M100 110L${10+i*22.5} 0" stroke="#c9a227" stroke-width="2"/>`).join('')}<path d="M60 110a40 40 0 0 1 80 0z" fill="#c9a227"/>`],
+ ['Simbolismo','Europa, final do séc. XIX','emocao impacto',['#2c2550','#7a5c9e','#c7b26a','#0f1a2b'],
+  'Fuga para o sonho, quase sempre pessimista, através de símbolos: cada elemento "quer dizer" outra coisa. Clima místico e noturno.',
+  'Campanhas que trabalham metáfora visual e mistério.',
+  'A lâmpada como símbolo de "ideia" e de esperança na escuridão.',
+  `<rect width="200" height="110" fill="#0f1a2b"/><circle cx="100" cy="50" r="30" fill="#2c2550"/><path d="M100 22a28 28 0 1 0 0.1 0" fill="none" stroke="#c7b26a" stroke-width="2"/><path d="M60 95q40-30 80 0" stroke="#7a5c9e" stroke-width="5" fill="none"/>`],
+ ['Expressionismo','Alemanha, 1905 em diante','emocao impacto',['#d7261e','#1b1b5e','#f2b705','#0d0d0d'],
+  'Emoção como fuga desesperada. Contraste e intensidade de cor, formas retorcidas, pinceladas violentas, despreza perspectiva e luz realista. Cinema com cenários distorcidos.',
+  'Causas sociais, campanhas de impacto, alertas (segurança elétrica, por exemplo).',
+  'Campanha "choque elétrico não avisa", com sombras e ângulos distorcidos.',
+  `<rect width="200" height="110" fill="#1b1b5e"/><path d="M0 110L40 30 70 80 110 10 150 70 200 20V110z" fill="#d7261e"/><path d="M90 110l20-60 10 60" fill="#f2b705"/>`],
+ ['Fauvismo','França, 1905 a 1907','leve oferta',['#ff3d00','#00a86b','#ffd400','#5b2bd6'],
+  '"As feras": cor pura direto do tubo, usada de forma arbitrária (árvore amarela, rosto verde), complementares, formas simples, sem claro-escuro. Temas leves e alegres.',
+  'Verão, varejo jovem, campanhas alegres que precisam de cor forte.',
+  'Ventilador do post de oferta num fundo de cores puras e complementares.',
+  `<rect width="200" height="110" fill="#ffd400"/><rect x="0" y="0" width="100" height="110" fill="#00a86b"/><circle cx="100" cy="55" r="34" fill="#ff3d00"/><circle cx="100" cy="55" r="12" fill="#5b2bd6"/>`],
+ ['Cubismo','França, 1907 (Picasso e Braque)','impacto',['#8a6d4b','#4b4b4b','#c4a77d','#2f5d8a'],
+  'Geometria: cubos e cilindros, o objeto visto por vários ângulos no mesmo plano, sem perspectiva. Fase analítica em marrom e cinza; sintética com cores fortes e colagem de jornal, letras e números.',
+  'Mostrar um produto "por todos os lados" numa só peça; colagens com preço e tipografia.',
+  'Furadeira fragmentada em planos, com recortes de números e preços.',
+  `<rect width="200" height="110" fill="#c4a77d"/><path d="M30 100L70 10 110 60z" fill="#8a6d4b"/><path d="M90 100L130 20 180 90z" fill="#4b4b4b"/><rect x="70" y="40" width="50" height="40" fill="#2f5d8a" opacity=".8" transform="rotate(-12 95 60)"/>`],
+ ['Futurismo','Itália, 1909 (Manifesto de Marinetti)','oferta impacto',['#e30613','#ffc400','#111111','#c0c0c0'],
+  'Velocidade, máquina, tecnologia e movimento: linhas de ação repetidas, diagonais, cores vibrantes. Usava a publicidade e uma tipografia exaltada, com onomatopeias.',
+  'Ofertas relâmpago, tecnologia, entrega rápida, esportes.',
+  'Story "Oferta relâmpago" com o produto em rastros de movimento e tipografia em diagonal.',
+  `<rect width="200" height="110" fill="#111"/>${[0,1,2,3,4].map(i=>`<path d="M${10+i*14} ${90-i*4}L${120+i*14} ${30-i*4}" stroke="${i%2?'#ffc400':'#e30613'}" stroke-width="8" opacity="${0.3+i*0.17}"/>`).join('')}<circle cx="178" cy="24" r="12" fill="#ffc400"/>`],
+ ['Suprematismo e Construtivismo','Rússia, anos 1910 e 1920','oferta impacto',['#e30613','#111111','#f2efe6','#ffc400'],
+  'Abstração geométrica: quadrados, círculos e barras de cor pura sobre fundo branco. O Construtivismo leva isso para cartazes, design e tipografia com mensagem social.',
+  'Cartaz de oferta, PDV, chamadas fortes com tipografia em bloco.',
+  'Encarte com barras vermelhas em diagonal e o preço num círculo preto.',
+  `<rect width="200" height="110" fill="#f2efe6"/><rect x="20" y="40" width="150" height="22" fill="#e30613" transform="rotate(-18 95 51)"/><circle cx="150" cy="70" r="26" fill="#111"/><rect x="30" y="74" width="40" height="22" fill="#111"/>`],
+ ['Dadaísmo','Europa, 1916','impacto',['#111111','#f2efe6','#e30613','#7f7f7f'],
+  'Contra comprar e jogar fora: valor no que não tem utilidade. Colagem, ready-made, nonsense, letras de tamanhos e fontes misturados.',
+  'Ações de guerrilha, humor, campanhas para jovens que gostam de ruptura.',
+  'Colagem com recortes de embalagens, fios e plugues formando letras.',
+  `<rect width="200" height="110" fill="#f2efe6"/><text x="12" y="48" font-size="38" font-weight="800" fill="#111" font-family="Barlow Condensed">DA</text><text x="62" y="86" font-size="44" fill="#e30613" font-family="Georgia" transform="rotate(8 80 70)">da</text><rect x="120" y="20" width="60" height="34" fill="#7f7f7f" transform="rotate(-10 150 37)"/>`],
+ ['Surrealismo','Paris, 1924 (Manifesto de Breton)','impacto',['#4f86c6','#e8c37a','#2b2b2b','#f2e6d0'],
+  'Quase além do real: inconsciente e sonhos. Objetos comuns em lugares inesperados (Magritte), realismo fotográfico com cena impossível (Dalí). Na foto, é o caminho da fotomontagem ao Photoshop.',
+  'Metáforas visuais e hipérboles: o produto fazendo algo impossível.',
+  'Uma lâmpada que vira a lua sobre a cidade: "a luz que transforma".',
+  `<rect width="200" height="110" fill="#4f86c6"/><rect x="0" y="80" width="200" height="30" fill="#e8c37a"/><circle cx="100" cy="40" r="20" fill="#f2e6d0"/><rect x="92" y="58" width="16" height="10" fill="#2b2b2b"/><path d="M40 80c10-30 30-30 40 0" fill="#2b2b2b"/>`],
+ ['Bauhaus','Alemanha, 1919 (escola)','sofisticado oferta',['#e30613','#ffc400','#1f4fa0','#111111'],
+  'Primeira escola de design: forma segue a função. Linhas retas, formas geométricas simples, muito branco e cores primárias pontuais, arte unida à indústria.',
+  'Marcas modernas e funcionais, ferramentas, móveis, identidade visual limpa.',
+  'Ícones I2 da Dimel com formas geométricas básicas e cores primárias.',
+  `<rect width="200" height="110" fill="#f2efe6"/><circle cx="50" cy="55" r="30" fill="#ffc400"/><rect x="90" y="25" width="50" height="60" fill="#e30613"/><path d="M150 85l25-55 25 55z" fill="#1f4fa0"/>`],
+ ['Modernismo brasileiro (Semana de 22)','São Paulo, 1922','brasil impacto leve',['#2e8b57','#f2c12e','#1e5aa8','#e07a3f'],
+  'As vanguardas europeias fundidas à cultura brasileira: Tarsila, Di Cavalcanti, Anita. Formas arredondadas e geométricas, cores tropicais, linguagem coloquial, temas do cotidiano.',
+  'Campanhas regionais e brasileiras: Copa, São João, orgulho local.',
+  'Campanha de São João da Dimel com bandeirinhas e formas à Tarsila.',
+  `<rect width="200" height="110" fill="#f2c12e"/><circle cx="150" cy="35" r="18" fill="#e07a3f"/><path d="M0 110C40 50 60 50 90 110z" fill="#2e8b57"/><path d="M80 110C110 40 140 60 170 110z" fill="#1e5aa8"/>`],
+ ['Pop Art','Inglaterra e EUA, anos 1950','oferta impacto',['#ff2d55','#ffd60a','#00b4d8','#111111'],
+  'Usa a própria linguagem da publicidade: cores intensas e chapadas, retículas, quadrinhos, repetição de produtos (Warhol e as sopas Campbell\'s), escala hiper-real.',
+  'Varejo, ofertas, embalagens, campanhas jovens e divertidas.',
+  'Grade de 4 ventiladores repetidos, cada um com uma cor chapada e o selo de desconto.',
+  [0,1,2,3].map(i=>`<rect x="${(i%2)*100}" y="${Math.floor(i/2)*55}" width="100" height="55" fill="${['#ff2d55','#ffd60a','#00b4d8','#111'][i]}"/><circle cx="${(i%2)*100+50}" cy="${Math.floor(i/2)*55+27}" r="16" fill="${['#ffd60a','#00b4d8','#111','#ff2d55'][i]}"/>`).join('')]
+];
+$('estilosGrid').innerHTML=estilos.map(([n,era,f,pal,vis,uso,dim,svg])=>`<div class="card st" data-f="${f}"><svg viewBox="0 0 200 110" role="img" aria-label="Ilustração do estilo ${n}">${svg}</svg><h3>${n}</h3><p class="era">${era}</p><div class="sw" aria-hidden="true">${pal.map(c=>`<i style="background:${c}"></i>`).join('')}</div><dl><dt>Visual</dt><dd>${vis}</dd><dt>Use quando</dt><dd>${uso}</dd><dt>Na Dimel</dt><dd>${dim}</dd></dl></div>`).join('');
+document.querySelectorAll('.filters button').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('#estilosGrid .card').forEach(c=>c.hidden=f!=='todos'&&!c.dataset.f.split(' ').includes(f))}));
+
+
+const ck=[
+ ['Estratégia',['O objetivo da peça cabe em uma frase','Sei quem é o público e o que ele quer','O tom combina com o cliente e o público','Formato, medidas e canal conferidos']],
+ ['Conceito',['O conceito visual está definido','Fiz o moodboard com referências variadas (não só Pinterest)','Paleta, tipografia, ícones e imagens definidos','Fiz o rough antes de ir pro programa','As peças derivam do KV']],
+ ['Composição',['A hierarquia está clara: dá pra dizer o 1º, 2º e 3º elemento','A ordem de leitura guia o olho até a chamada para ação','Tudo alinhado, nada encostado na margem','Elementos relacionados estão próximos','O contraste destaca o que importa','Há espaço em branco suficiente','O equilíbrio (simétrico ou assimétrico) funciona']],
+ ['Tipografia e cor',['A fonte reforça a mensagem (retórica tipográfica)','Combinação de fontes harmoniosa','Kerning e entrelinha conferidos nos textos grandes','Só uso as cores da paleta','A harmonia das cores é intencional','RGB para digital, CMYK para impressão']],
+ ['Técnico',['Resolução certa (PPI no digital, DPI na impressão)','Não aumentei imagem pequena','Edição não destrutiva: objetos inteligentes, máscaras, ajustes','Camadas nomeadas e em grupos','Nada importante nas áreas de interface do story ou Reels','Exportei e testei no celular']],
+ ['Entrega',['Todas as peças da campanha seguem o mesmo padrão (repetição)','Adaptei o conteúdo a cada rede ou suporte','Sei apresentar a campanha: conceito, KV e peças']]
+];
+let saved={};
+try{saved=JSON.parse(localStorage.getItem('guia-da-ck')||'{}')}catch(e){}
+$('ck').innerHTML=ck.map(([g,items],gi)=>`<fieldset><legend>${g}</legend>${items.map((t,i)=>{const id=`c${gi}-${i}`;return`<label for="${id}"><input type="checkbox" id="${id}" ${saved[id]?'checked':''}><span>${t}</span></label>`}).join('')}</fieldset>`).join('');
+const total=ck.reduce((n,[,i])=>n+i.length,0);
+const upd=()=>{const boxes=[...document.querySelectorAll('#ck input')];const s={};let n=0;boxes.forEach(b=>{if(b.checked){s[b.id]=1;n++}});try{localStorage.setItem('guia-da-ck',JSON.stringify(s))}catch(e){}$('bar').style.width=(n/total*100)+'%';$('count').textContent=`${n} de ${total} itens marcados`};
+$('ck').addEventListener('change',upd);
+$('reset').addEventListener('click',()=>{document.querySelectorAll('#ck input').forEach(b=>b.checked=false);upd()});
+upd();
+}
+</script>
+</body>
+</html>
